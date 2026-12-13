@@ -1,6 +1,6 @@
-# UGent Bad Press Tracker 📉
+# UGent Press Monitor 📉
 
-An automated, retro-themed terminal dashboard tracking days elapsed since Ghent University (UGent) last appeared in controversial or negative press coverage.
+An automated media dashboard tracking institutional reputation, negative press controversies, and positive press coverage of Ghent University (Universiteit Gent).
 
 **Live Site:** [https://gusmet.github.io/UGent_bad_press_tracker/](https://gusmet.github.io/UGent_bad_press_tracker/)
 
@@ -9,25 +9,26 @@ An automated, retro-themed terminal dashboard tracking days elapsed since Ghent 
 ## How It Works
 
 1. **Scrapes:** A GitHub Actions cron job polls Google News RSS four times daily for Flemish media mentions of UGent.
-2. **Filters & Evaluates:** Python strips old archive republishings, then passes candidate headlines to Google's Gemini Flash model to audit institutional impact.
-3. **Stores:** Confirmed controversies reset the counter and commit updated history directly to `data/status.json`.
-4. **Displays:** A static CRT-styled dashboard hosted on GitHub Pages fetches `status.json` and renders the active streak, record streak, and the ten most recent incidents.
+2. **Filters & Evaluates:** Python strips archive republishings and past-year retrospectives, then passes candidate headlines to Google's Gemini Flash model to classify `sentiment` (`negative`, `positive`, or `neutral`) and `severity` (`low`, `medium`, or `high`).
+3. **Groups & Stores:** Articles covering the same story within a 21-day window are merged into a single `event` inside `data/status.json`, preventing duplicate outlet coverage from inflating counts or repeatedly resetting the streak. Data is retained for 365 days.
+4. **Displays:** A static dashboard hosted on GitHub Pages fetches `data/status.json` to render the `overall status`, active and record incident-free streaks, a 12-month `reputation score` trajectory, and a filterable feed of grouped `events`.
 
 ---
 
-## Classification Rules
+## Classification & Reputation Model
 
-* **Counts as Bad Press:** Infrastructure failures (asbestos closures, room shortages, teaching in cinemas), governance crises, executive scandals, student protests/occupations, and formal grievances from the student council (GSR) or unions.
-* **Ignored:** Scientific discoveries/research papers, professors acting as external media commentators, routine campus notices, sports, and historical retrospectives.
+- **Bad Press (`negative`):** Infrastructure failures (asbestos closures, room shortages, teaching in cinemas), governance crises, executive scandals, student protests/occupations, staff or student misconduct, and formal grievances from the student council (GSR) or unions. Rated as `low`, `medium`, or `high` `severity`.
+- **Positive Press (`positive`):** Major institutional honours, significant international ranking gains, prestigious large-scale funding wins, or major campus welfare and sustainability milestones.
+- **Ignored (`neutral`):** Routine scientific discoveries/research papers, professors acting as external media commentators, satire/parody sites, sports, routine campus notices, and historical retrospectives.
+- **Reputation Score:** Calculated client-side from `events` using a 14-day half-life exponential decay model (`high`: `-3`, `medium`: `-2`, `low`: `-1`, `positive`: `+2`). The `overall status` transitions smoothly between **Bad**, **Neutral**, and **Good** as recent coverage fades or balances out.
 
 ---
 
 ## Manual Overrides
 
 If a story is missed or misclassified, edit `data/status.json` directly via the GitHub web editor:
-1. Update `last_incident_date` (ISO format), `last_incident_title`, and `last_incident_url`.
-2. Add the incident object to the `history` array.
-3. Commit to `main` — GitHub Pages updates immediately.
+1. Add, edit, or remove the relevant object inside the `events` array (setting `sentiment`, `severity`, `summary`, `first_seen`, `last_updated`, and `articles`).
+2. Commit to `main` — GitHub Pages updates immediately.
 
 ---
 
