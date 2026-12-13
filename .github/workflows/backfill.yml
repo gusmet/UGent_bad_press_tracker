@@ -3,7 +3,7 @@ name: Backfill Historical Events (One-Off)
 on:
   push:
     branches:
-      - your-branch-name
+      - gusmet-patch-2
     paths-ignore:
       - "data/status.json"
   workflow_dispatch:
