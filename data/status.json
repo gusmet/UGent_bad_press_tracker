@@ -1,58 +1,89 @@
 {
-  "last_incident_date": "2026-12-12T21:42:45.787179+00:00",
+  "last_checked_date": "2026-12-12T21:42:45.787179+00:00",
+  "longest_streak_days": 32,
+  "last_incident_date": "2026-12-06T15:20:44.076691+00:00",
   "last_incident_title": "NSV stap dichter bij verlies erkenning aan UGent: Sociale Raad geeft positief advies over schrapping - HLN",
   "last_incident_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ29sVmRhSnJTSHRNZnF0WTJXdi1BcE5Ra3lXUFlsSi1naEQ4WWpaT2xJV29JU0NSdzJWcUdpMTMyMm1oMUhncDYwbGY2OXhzNlpZakxDOFZXZXA0cnJtYzNJT2pvZ0o0VllnSHNLcXFNTDBsWDhTTHdma2V2VFFVaUozYkI0Y2M3X2xJb1dVTWhuQXdkeVFybjh1eVZSN0NwUzB6Yk5abWVOLWQxQUlSbUNUYUhNSGRhNEtVbkVRZTBPTy1BUWVqejQ2MWtlZw?oc=5",
-  "longest_streak_days": 32,
-  "history": [
+  "events": [
     {
-      "date": "2026-12-04T20:25:26.737076+00:00",
-      "title": "Studentenkring UGent onder vuur na grensoverschrijdend gedrag met koe en wantoestanden tijdens doop: “Deze persoon mag toch geen dierenarts worden?” - HLN",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTTR1alBmaWxRelktcUJHMzRFenYtTmVSVWlzazlrQUxsdVV3VWtJd3pGMHRvN2FjYlQ1MHdTTWlGWHJyeWlldnJ5WlVUTXByeFNtZE43aWNINEk3dW8tb1RoMEwxUDZxU21QUUVlT29rSU1KQlMtYUhXRXY5V2JjSjUwWnNuVjZMWUZZa2hQakdRTERxeU5maGczX1d2QkFuN3N1eWFLdFd0TWhmM041d1J5bUVhWW1lY01QelFEc0RXMVFzUUZUaWhCRFc0c3VGaW5mVW8yYU01dUdTTnRJQldXMFRGbkl5OHE3bTA5TnhrQTVERzVSNFA0N01xYW9XOTlLRDU3SVMycTA?oc=5"
+      "event_id": "evt_20261206_nsv_sanctions",
+      "sentiment": "negative",
+      "severity": "high",
+      "summary": "UGent sanctions student association NSV after banned lecture, prompting ministerial criticism and derecognition advice.",
+      "first_seen": "2026-12-06T15:20:44.076691+00:00",
+      "last_updated": "2026-12-12T21:42:45.787179+00:00",
+      "articles": [
+        {
+          "date": "2026-12-06T15:20:44.076691+00:00",
+          "source": "v-nieuws",
+          "title": "NSV! krijgt zware sancties nadat UGent lezing op laatste moment verbiedt - v-nieuws",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR2JBZFA2LUNPWFJBX0NUd0U2OXY1QVVldGZlX1FjbmNvMlhlT2RlYnMtelBHZEYyUHBYeFVGOFByaWdiTFIxVFQ1cGx6T1lqX1BZQ19uZzhYNm1ranl2TDAwMVFqTEV1OGtxNWpXcFczTjN3NzRsb0p6dlJQSFlKcGJkZDVYSW9RazNyRUFsNGtCbXZ3eURkanFVcFA?oc=5"
+        },
+        {
+          "date": "2026-12-08T23:13:01.445807+00:00",
+          "source": "De Standaard",
+          "title": "UGent neemt tijdelijke maatregelen tegen studentenvereniging NSV na verboden lezing - De Standaard",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMmJ2UjdSV3ZFR0RRZXRKdWpxR24yQjVHME9QWGZLdFNfdTZRODJ3V1g5T0hGWTA4WS16ZjI4SEJKenc5QXBzRG4zbWpqdU1YWWRoWmFhUjMyZjFHX1dET1RyUDYxbHQ1b1RsX1VWNGRMbmV4TlQwdFR6TUFvd09ORzNGQ0JUT18wZDE5LW9DcURQQVY3c2V6WkNZcWU1bXl6RmFFMGF4dFowX0RKTGdiWmk2SUpLN0hPeXdNNnNEYm93a1UyTFlZNlFyR2dZZUk?oc=5"
+        },
+        {
+          "date": "2026-12-09T20:06:45.791285+00:00",
+          "source": "HLN",
+          "title": "UGent legt studentenvereniging NSV drie maanden sancties op na verboden lezing, ook subsidies voorlopig stopgezet - HLN",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON29WRjJfR1luZFF6QmhNMFprZWhac1J2b0EyQThyS2ZxQUx3c0dFREY5SVlRZHhIXzB2c3liTE4wVldpUGtacWZpLXJTN0ZrSzZMM09hVDFGUUpNY0JDek1qQ3J3ZTJpZ1NpOGZEdC1XWmwxR1NRZ09iQnlIbGk4R1hBeURDaDk4aTFoVWZKWUd6a2EtbEZwVDFJRXB0TFQwdmZaa2hzSElWclFibllvMUZ4QVJPM1Q4SFh6dzUxemV5RXc0eWFxV0VQWDBWTnlYUmRQYzVvd2JtWXdUMXI4?oc=5"
+        },
+        {
+          "date": "2026-12-10T22:04:33.503011+00:00",
+          "source": "HLN",
+          "title": "Waarom minister Demir afgelaste lezingen aan UGent bijzonder zorgwekkend vindt: “Dit zou plek moeten zijn waar ideeën mogen botsen” - HLN",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTHJWdlRyTDJwQXpRN202dERQRTZ2cUtCaElXN2dmSDFySk9LTGI3T1VoUlhJSkhvNGoxMG1Udk1rdWE4ZTlJbzBPcy13a2MxanllUEx2Y0Vhbl9WOGlwcjUzNEhwOVVZZEZJLXpEYV8yNHdkeERLaW5ES2RZdzQtVEQxZ0pPSUpZX1VuNUl6al9IbE9WUk44SWV3QlNZMUp3UXhQdmd3TWtyd2hHeV9RVVFNUlZFSlNZUUEyUWZ5NWEwS0NLMjhKVFhNYXpKR3JmYVBEWFRmbnVpSTJlOG9ydnd3Z3NveEEtS0YwV3puR0Vubmlr?oc=5"
+        },
+        {
+          "date": "2026-12-12T21:42:45.787179+00:00",
+          "source": "HLN",
+          "title": "NSV stap dichter bij verlies erkenning aan UGent: Sociale Raad geeft positief advies over schrapping - HLN",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ29sVmRhSnJTSHRNZnF0WTJXdi1BcE5Ra3lXUFlsSi1naEQ4WWpaT2xJV29JU0NSdzJWcUdpMTMyMm1oMUhncDYwbGY2OXhzNlpZakxDOFZXZXA0cnJtYzNJT2pvZ0o0VllnSHNLcXFNTDBsWDhTTHdma2V2VFFVaUozYkI0Y2M3X2xJb1dVTWhuQXdkeVFybjh1eVZSN0NwUzB6Yk5abWVOLWQxQUlSbUNUYUhNSGRhNEtVbkVRZTBPTy1BUWVqejQ2MWtlZw?oc=5"
+        }
+      ]
     },
     {
-      "date": "2026-12-05T15:17:49.134536+00:00",
-      "title": "\"Feiten met koe hebben niets te maken met studentenclub\": Diergeneeskundige Kring UGent reageert na meldingen - VRT",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tM0lCNHV5STRDRDByQlpuV1k2dEFQVy13d0hjQjBiNVNxanduMWI3c1hOVzZ6Z254dUI4SFo2SGZpOUdITGFMSUFueGdzVUQ0YlFMRlJYZUxrTnhGSFc3ODhSaG11eVdPU2dTM1E0a2c2NW5FZC1iM1U3bkc?oc=5"
-    },
-    {
-      "date": "2026-12-05T22:37:37.125358+00:00",
-      "title": "Onderzoek naar studentenkring Dierengeneeskunde UGent na grensoverschrijdend gedrag met koe - De Standaard",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb0VQZmpDNXBWb2czdmxRWWkteTJKTGxNZFhrRG9EV1MybXBRcW05bHN2TlhaSkV1eW1BUTRnREZ2X2hGYVoxemNyNDlNLS1lNEpINmdZNlM5eUd2TFVRUG1tUkpPM00xXzU4eVh3Y1JId1BVSEhLVTZmZ08yem5MNUNrU0FneWVDaW0yZ0lUZU1TeVg5UGViaGduUFVZaGhDUmtqeER3cFZhdFllY0d6cGtzckpGQ2R1X2pUSTNOOFdURTV5S1hTenBTMTlHOUVQSThkVUhtWmtNUQ?oc=5"
-    },
-    {
-      "date": "2026-12-06T15:20:44.076691+00:00",
-      "title": "NSV! krijgt zware sancties nadat UGent lezing op laatste moment verbiedt - v-nieuws",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR2JBZFA2LUNPWFJBX0NUd0U2OXY1QVVldGZlX1FjbmNvMlhlT2RlYnMtelBHZEYyUHBYeFVGOFByaWdiTFIxVFQ1cGx6T1lqX1BZQ19uZzhYNm1ranl2TDAwMVFqTEV1OGtxNWpXcFczTjN3NzRsb0p6dlJQSFlKcGJkZDVYSW9RazNyRUFsNGtCbXZ3eURkanFVcFA?oc=5"
-    },
-    {
-      "date": "2026-12-07T18:40:38.061562+00:00",
-      "title": "Animal Rights dient strafklacht in voor dierenmishandeling van kalf door VDK-student UGent - VRT",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXJ1VUNWbHVBYU5TR2h4T3dvcEoxWHhPZV8zZHMxX292Sy1GYzJkLWh6eFAzS05LSjJZQ0pMcFhqeFNGY2N1aWRIelk1dXJ5b21xM0oySlI2VFYtV1lmRlBKTTNxRjBuYUV6Nlc1MlRwWVZtbHFtdUNfRjlfR0ZqQXIybDRNNGtISkdiZ2F1c19xaW1DQ0oyZmRhQUZXdjlnSDQwdmNMdw?oc=5"
-    },
-    {
-      "date": "2026-12-08T23:13:01.445807+00:00",
-      "title": "UGent neemt tijdelijke maatregelen tegen studentenvereniging NSV na verboden lezing - De Standaard",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMmJ2UjdSV3ZFR0RRZXRKdWpxR24yQjVHME9QWGZLdFNfdTZRODJ3V1g5T0hGWTA4WS16ZjI4SEJKenc5QXBzRG4zbWpqdU1YWWRoWmFhUjMyZjFHX1dET1RyUDYxbHQ1b1RsX1VWNGRMbmV4TlQwdFR6TUFvd09ORzNGQ0JUT18wZDE5LW9DcURQQVY3c2V6WkNZcWU1bXl6RmFFMGF4dFowX0RKTGdiWmk2SUpLN0hPeXdNNnNEYm93a1UyTFlZNlFyR2dZZUk?oc=5"
-    },
-    {
-      "date": "2026-12-09T20:06:45.791285+00:00",
-      "title": "UGent legt studentenvereniging NSV drie maanden sancties op na verboden lezing, ook subsidies voorlopig stopgezet - HLN",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON29WRjJfR1luZFF6QmhNMFprZWhac1J2b0EyQThyS2ZxQUx3c0dFREY5SVlRZHhIXzB2c3liTE4wVldpUGtacWZpLXJTN0ZrSzZMM09hVDFGUUpNY0JDek1qQ3J3ZTJpZ1NpOGZEdC1XWmwxR1NRZ09iQnlIbGk4R1hBeURDaDk4aTFoVWZKWUd6a2EtbEZwVDFJRXB0TFQwdmZaa2hzSElWclFibllvMUZ4QVJPM1Q4SFh6dzUxemV5RXc0eWFxV0VQWDBWTnlYUmRQYzVvd2JtWXdUMXI4?oc=5"
-    },
-    {
-      "date": "2026-12-10T22:04:33.503011+00:00",
-      "title": "Waarom minister Demir afgelaste lezingen aan UGent bijzonder zorgwekkend vindt: “Dit zou plek moeten zijn waar ideeën mogen botsen” - HLN",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTHJWdlRyTDJwQXpRN202dERQRTZ2cUtCaElXN2dmSDFySk9LTGI3T1VoUlhJSkhvNGoxMG1Udk1rdWE4ZTlJbzBPcy13a2MxanllUEx2Y0Vhbl9WOGlwcjUzNEhwOVVZZEZJLXpEYV8yNHdkeERLaW5ES2RZdzQtVEQxZ0pPSUpZX1VuNUl6al9IbE9WUk44SWV3QlNZMUp3UXhQdmd3TWtyd2hHeV9RVVFNUlZFSlNZUUEyUWZ5NWEwS0NLMjhKVFhNYXpKR3JmYVBEWFRmbnVpSTJlOG9ydnd3Z3NveEEtS0YwV3puR0Vubmlr?oc=5"
-    },
-    {
-      "date": "2026-12-11T22:57:56.932466+00:00",
-      "title": "Nieuwe meldingen van wantoestanden bij Gentse studentenkring diergeneeskunde: universiteit neemt maatregelen - Nieuwsblad",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWWlMS0hEMFlBY3JmUDJQRlNuenI5Uk9FZ1BnSk9JMjF6UE1EYXFaQTJGNEJRLVY3SDZBeXZzWFJReE9zNkhSNWJpYTFoUXMyZXNmajRWUHF2ZEJ1eWpGQmxTcTY2WE9WOGxfT2x1MTI3QjA3MXhQcU45ck5FaW1GNUc5M3dxZ3hieXhSRVhiLWN6U0p4VjQ1N2tpOVpwRDV0b3hYWXpPalM4ZEhJRTFpdkhzVEk4VEtQOGJVdzVuMElXSHdXWWFHcmJqb3hBcXN4WVdKY1VmR2d2QjQ3eFJqQUZiQkhEeDNFQ0lRc0U3Tlo?oc=5"
-    },
-    {
-      "date": "2026-12-12T21:42:45.787179+00:00",
-      "title": "NSV stap dichter bij verlies erkenning aan UGent: Sociale Raad geeft positief advies over schrapping - HLN",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ29sVmRhSnJTSHRNZnF0WTJXdi1BcE5Ra3lXUFlsSi1naEQ4WWpaT2xJV29JU0NSdzJWcUdpMTMyMm1oMUhncDYwbGY2OXhzNlpZakxDOFZXZXA0cnJtYzNJT2pvZ0o0VllnSHNLcXFNTDBsWDhTTHdma2V2VFFVaUozYkI0Y2M3X2xJb1dVTWhuQXdkeVFybjh1eVZSN0NwUzB6Yk5abWVOLWQxQUlSbUNUYUhNSGRhNEtVbkVRZTBPTy1BUWVqejQ2MWtlZw?oc=5"
+      "event_id": "evt_20261204_vdk_animal_abuse",
+      "sentiment": "negative",
+      "severity": "high",
+      "summary": "UGent investigates veterinary student association following hazing misconduct and criminal animal cruelty complaint.",
+      "first_seen": "2026-12-04T20:25:26.737076+00:00",
+      "last_updated": "2026-12-11T22:57:56.932466+00:00",
+      "articles": [
+        {
+          "date": "2026-12-04T20:25:26.737076+00:00",
+          "source": "HLN",
+          "title": "Studentenkring UGent onder vuur na grensoverschrijdend gedrag met koe en wantoestanden tijdens doop: “Deze persoon mag toch geen dierenarts worden?” - HLN",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTTR1alBmaWxRelktcUJHMzRFenYtTmVSVWlzazlrQUxsdVV3VWtJd3pGMHRvN2FjYlQ1MHdTTWlGWHJyeWlldnJ5WlVUTXByeFNtZE43aWNINEk3dW8tb1RoMEwxUDZxU21QUUVlT29rSU1KQlMtYUhXRXY5V2JjSjUwWnNuVjZMWUZZa2hQakdRTERxeU5maGczX1d2QkFuN3N1eWFLdFd0TWhmM041d1J5bUVhWW1lY01QelFEc0RXMVFzUUZUaWhCRFc0c3VGaW5mVW8yYU01dUdTTnRJQldXMFRGbkl5OHE3bTA5TnhrQTVERzVSNFA0N01xYW9XOTlLRDU3SVMycTA?oc=5"
+        },
+        {
+          "date": "2026-12-05T15:17:49.134536+00:00",
+          "source": "VRT",
+          "title": "\"Feiten met koe hebben niets te maken met studentenclub\": Diergeneeskundige Kring UGent reageert na meldingen - VRT",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tM0lCNHV5STRDRDByQlpuV1k2dEFQVy13d0hjQjBiNVNxanduMWI3c1hOVzZ6Z254dUI4SFo2SGZpOUdITGFMSUFueGdzVUQ0YlFMRlJYZUxrTnhGSFc3ODhSaG11eVdPU2dTM1E0a2c2NW5FZC1iM1U3bkc?oc=5"
+        },
+        {
+          "date": "2026-12-05T22:37:37.125358+00:00",
+          "source": "De Standaard",
+          "title": "Onderzoek naar studentenkring Dierengeneeskunde UGent na grensoverschrijdend gedrag met koe - De Standaard",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb0VQZmpDNXBWb2czdmxRWWkteTJKTGxNZFhrRG9EV1MybXBRcW05bHN2TlhaSkV1eW1BUTRnREZ2X2hGYVoxemNyNDlNLS1lNEpINmdZNlM5eUd2TFVRUG1tUkpPM00xXzU4eVh3Y1JId1BVSEhLVTZmZ08yem5MNUNrU0FneWVDaW0yZ0lUZU1TeVg5UGViaGduUFVZaGhDUmtqeER3cFZhdFllY0d6cGtzckpGQ2R1X2pUSTNOOFdURTV5S1hTenBTMTlHOUVQSThkVUhtWmtNUQ?oc=5"
+        },
+        {
+          "date": "2026-12-07T18:40:38.061562+00:00",
+          "source": "VRT",
+          "title": "Animal Rights dient strafklacht in voor dierenmishandeling van kalf door VDK-student UGent - VRT",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXJ1VUNWbHVBYU5TR2h4T3dvcEoxWHhPZV8zZHMxX292Sy1GYzJkLWh6eFAzS05LSjJZQ0pMcFhqeFNGY2N1aWRIelk1dXJ5b21xM0oySlI2VFYtV1lmRlBKTTNxRjBuYUV6Nlc1MlRwWVZtbHFtdUNfRjlfR0ZqQXIybDRNNGtISkdiZ2F1c19xaW1DQ0oyZmRhQUZXdjlnSDQwdmNMdw?oc=5"
+        },
+        {
+          "date": "2026-12-11T22:57:56.932466+00:00",
+          "source": "Nieuwsblad",
+          "title": "Nieuwe meldingen van wantoestanden bij Gentse studentenkring diergeneeskunde: universiteit neemt maatregelen - Nieuwsblad",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWWlMS0hEMFlBY3JmUDJQRlNuenI5Uk9FZ1BnSk9JMjF6UE1EYXFaQTJGNEJRLVY3SDZBeXZzWFJReE9zNkhSNWJpYTFoUXMyZXNmajRWUHF2ZEJ1eWpGQmxTcTY2WE9WOGxfT2x1MTI3QjA3MXhQcU45ck5FaW1GNUc5M3dxZ3hieXhSRVhiLWN6U0p4VjQ1N2tpOVpwRDV0b3hYWXpPalM4ZEhJRTFpdkhzVEk4VEtQOGJVdzVuMElXSHdXWWFHcmJqb3hBcXN4WVdKY1VmR2d2QjQ3eFJqQUZiQkhEeDNFQ0lRc0U3Tlo?oc=5"
+        }
+      ]
     }
   ],
   "processed_ids": [
