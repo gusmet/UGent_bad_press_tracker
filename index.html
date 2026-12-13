@@ -1,204 +1,391 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UGent Controversy Tracker</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UGent Press Monitor</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
   <style>
-    :root {
-      --crt-green: #33ff33;
-      --crt-bg: #050d05;
-      --crt-dim: #1b8a1b;
-      --crt-border: #145214;
-    }
-    body {
-      background-color: var(--crt-bg);
-      color: var(--crt-green);
-      font-family: 'Share Tech Mono', monospace;
-      text-shadow: 0 0 4px rgba(51, 255, 51, 0.45);
-    }
-    .font-vt323 {
-      font-family: 'VT323', monospace;
-    }
-    /* CRT Scanline Overlay */
-    .scanlines {
-      background: linear-gradient(
-        rgba(18, 16, 16, 0) 50%, 
-        rgba(0, 0, 0, 0.35) 50%
-      ), linear-gradient(
-        90deg,
-        rgba(255, 0, 0, 0.03),
-        rgba(0, 255, 0, 0.01),
-        rgba(0, 0, 255, 0.03)
-      );
-      background-size: 100% 4px, 6px 100%;
-      pointer-events: none;
-    }
+    details > summary { list-style: none; }
+    details > summary::-webkit-details-marker { display: none; }
+    details[open] .chevron { transform: rotate(180deg); }
   </style>
 </head>
-<body class="min-h-screen p-4 md:p-8 flex flex-col justify-between relative selection:bg-[#33ff33] selection:text-black">
-  <div class="fixed inset-0 scanlines z-50"></div>
+<body class="bg-zinc-950 text-zinc-100 min-h-screen antialiased selection:bg-indigo-500/30">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10">
 
-  <div class="max-w-4xl mx-auto w-full space-y-6 z-10">
     <!-- Header -->
-    <header class="border border-[#145214] bg-[#081408] p-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+    <header class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-zinc-800/80">
       <div>
-        <h1 class="text-xl sm:text-2xl font-bold tracking-wider">UGENT_MEDIA_MONITOR // SYS_STATUS</h1>
-        <p class="text-xs text-[#1b8a1b]">AUTONOMOUS CONTROVERSY LOG // READ-ONLY DISPATCH</p>
+        <div class="inline-flex items-center gap-2 text-xs font-medium text-zinc-400 mb-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span>Automated Media Audit · Universiteit Gent</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">UGent Press Monitor</h1>
       </div>
-      <div class="text-xs border border-[#145214] px-2 py-1 bg-[#050d05]">
-        FEED: <span class="text-green-400 font-bold">ONLINE (4X/DAY)</span>
+      <div class="text-xs font-mono text-zinc-500" id="last-checked">
+        Last checked: —
       </div>
     </header>
 
-    <!-- Main Counter Panel -->
-    <main class="border-2 border-[#33ff33] bg-[#050d05] p-6 text-center shadow-[0_0_15px_rgba(51,255,51,0.15)]">
-      <p class="text-sm md:text-base tracking-widest text-[#1b8a1b] uppercase">
-        Days Elapsed Since Last Recorded Press Incident
-      </p>
+    <!-- Error Banner -->
+    <div id="error-banner" class="hidden mt-6 p-4 rounded-xl border border-red-500/30 bg-red-500/10 text-red-300 text-sm"></div>
 
-      <div class="my-4">
-        <span id="day-counter" class="font-vt323 text-8xl md:text-9xl font-bold tracking-tight inline-block">--</span>
-        <span class="font-vt323 text-4xl md:text-5xl ml-2">DAYS</span>
-      </div>
-
-      <!-- Streaks Telemetry -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-lg mx-auto pt-4 border-t border-[#145214] text-xs md:text-sm">
-        <div class="border border-[#145214] p-2 bg-[#081408]">
-          <span class="text-[#1b8a1b] block">CURRENT STATUS:</span>
-          <span id="current-status" class="font-bold">INITIALISING...</span>
+    <!-- Primary KPI Grid -->
+    <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+      <!-- Days Since Last Bad Press -->
+      <div class="p-5 rounded-2xl bg-zinc-900/70 border border-zinc-800 flex flex-col justify-between">
+        <span class="text-xs font-medium uppercase tracking-wider text-zinc-400">Days Without Incident</span>
+        <div class="mt-3 flex items-baseline gap-2">
+          <span id="kpi-days" class="text-4xl font-bold font-mono text-white">—</span>
+          <span class="text-sm text-zinc-500">days</span>
         </div>
-        <div class="border border-[#145214] p-2 bg-[#081408]">
-          <span class="text-[#1b8a1b] block">RECORD STREAK:</span>
-          <span id="longest-streak" class="font-bold">-- DAYS</span>
+        <div class="mt-3 text-xs text-zinc-500">
+          All-time record: <span id="kpi-record" class="font-mono text-zinc-300">—</span> days
         </div>
       </div>
-    </main>
 
-    <!-- Latest Incident Dispatch -->
-    <section class="border border-[#145214] bg-[#081408] p-4 space-y-2">
-      <div class="text-xs font-bold text-[#1b8a1b] flex items-center justify-between border-b border-[#145214] pb-2">
-        <span>LATEST DOCUMENTED INCIDENT</span>
-        <span id="incident-timestamp">--</span>
+      <!-- Unique Bad Press Events (30d) -->
+      <div class="p-5 rounded-2xl bg-zinc-900/70 border border-zinc-800 flex flex-col justify-between">
+        <span class="text-xs font-medium uppercase tracking-wider text-zinc-400">Bad Press (30 Days)</span>
+        <div class="mt-3 flex items-baseline gap-2">
+          <span id="kpi-neg-events" class="text-4xl font-bold font-mono text-rose-400">—</span>
+          <span class="text-sm text-zinc-500">events</span>
+        </div>
+        <div class="mt-3 text-xs text-zinc-500">
+          Across <span id="kpi-neg-articles" class="font-mono text-zinc-300">—</span> grouped articles
+        </div>
       </div>
-      <div class="pt-1">
-        <p id="incident-title" class="text-sm md:text-base font-medium">Fetching telemetry...</p>
-        <a id="incident-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-block mt-2 text-xs underline hover:text-white">
-          [READ_PRESS_DISPATCH] &rarr;
-        </a>
+
+      <!-- Severity Breakdown (30d) -->
+      <div class="p-5 rounded-2xl bg-zinc-900/70 border border-zinc-800 flex flex-col justify-between">
+        <span class="text-xs font-medium uppercase tracking-wider text-zinc-400">30-Day Severity Split</span>
+        <div class="mt-3 flex items-center gap-3 font-mono text-sm">
+          <span class="text-rose-400"><strong id="sev-high">0</strong> High</span>
+          <span class="text-amber-400"><strong id="sev-med">0</strong> Med</span>
+          <span class="text-sky-400"><strong id="sev-low">0</strong> Low</span>
+        </div>
+        <div class="mt-3 w-full h-2 rounded-full bg-zinc-800 overflow-hidden flex" id="sev-bar">
+          <div id="bar-high" class="bg-rose-500 h-full transition-all" style="width: 0%"></div>
+          <div id="bar-med" class="bg-amber-400 h-full transition-all" style="width: 0%"></div>
+          <div id="bar-low" class="bg-sky-400 h-full transition-all" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Positive News (30d) -->
+      <div class="p-5 rounded-2xl bg-zinc-900/70 border border-zinc-800 flex flex-col justify-between">
+        <span class="text-xs font-medium uppercase tracking-wider text-zinc-400">Positive Press (30 Days)</span>
+        <div class="mt-3 flex items-baseline gap-2">
+          <span id="kpi-pos-events" class="text-4xl font-bold font-mono text-emerald-400">—</span>
+          <span class="text-sm text-zinc-500">events</span>
+        </div>
+        <div class="mt-3 text-xs text-zinc-500">
+          Across <span id="kpi-pos-articles" class="font-mono text-zinc-300">—</span> grouped articles
+        </div>
       </div>
     </section>
 
-    <!-- Incident History Log -->
-    <section class="border border-[#145214] bg-[#081408] p-4 space-y-3">
-      <div class="text-xs font-bold text-[#1b8a1b] flex justify-between items-center border-b border-[#145214] pb-2">
-        <span>INCIDENT_HISTORY_BUFFER (LAST 10 EVENTS)</span>
-        <span class="text-[10px] text-green-700">STATIC_MIRROR</span>
+    <!-- 12-Month Overview Chart -->
+    <section class="mt-8 p-6 rounded-2xl bg-zinc-900/70 border border-zinc-800">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+        <div>
+          <h2 class="text-sm font-semibold text-white">12-Month Event Volume</h2>
+          <p class="text-xs text-zinc-500">Unique grouped events per month (excluding duplicate outlet coverage)</p>
+        </div>
+        <div class="flex items-center gap-4 text-xs text-zinc-400">
+          <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-rose-500"></span>Bad Press</span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-emerald-500"></span>Positive</span>
+        </div>
+      </div>
+      <div id="monthly-chart" class="grid grid-cols-12 gap-2 items-end h-36 pt-4"></div>
+    </section>
+
+    <!-- Controls & Filter Bar -->
+    <section class="mt-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <!-- Sentiment Tabs -->
+      <div class="inline-flex p-1 rounded-xl bg-zinc-900 border border-zinc-800 self-start" id="sentiment-filters">
+        <button data-sentiment="all" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-zinc-800 text-white">All Events</button>
+        <button data-sentiment="negative" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium text-zinc-400 hover:text-white">Bad Press</button>
+        <button data-sentiment="positive" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium text-zinc-400 hover:text-white">Positive</button>
       </div>
 
-      <div class="overflow-x-auto">
-        <table class="w-full text-left text-xs">
-          <thead>
-            <tr class="text-[#1b8a1b] border-b border-[#145214]">
-              <th class="py-2 pr-4">DATE</th>
-              <th class="py-2 pr-4">HEADLINE</th>
-              <th class="py-2 text-right">SOURCE</th>
-            </tr>
-          </thead>
-          <tbody id="history-table" class="divide-y divide-[#145214]/50">
-            <tr>
-              <td colspan="3" class="py-4 text-center text-[#1b8a1b]">Loading telemetry archives...</td>
-            </tr>
-          </tbody>
-        </table>
+      <div class="flex flex-wrap items-center gap-2">
+        <!-- Severity Filter -->
+        <select id="severity-filter" class="bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs rounded-xl px-3 py-2 focus:outline-none focus:border-zinc-600">
+          <option value="all">All Severities</option>
+          <option value="high">High Severity</option>
+          <option value="medium">Medium Severity</option>
+          <option value="low">Low Severity</option>
+        </select>
+
+        <!-- Time Range Filter -->
+        <select id="range-filter" class="bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs rounded-xl px-3 py-2 focus:outline-none focus:border-zinc-600">
+          <option value="30">Last 30 Days</option>
+          <option value="365">Last 12 Months</option>
+        </select>
       </div>
     </section>
+
+    <!-- Grouped Event Feed -->
+    <section id="events-feed" class="mt-6 space-y-3"></section>
+
+    <!-- Footer -->
+    <footer class="mt-14 pt-6 border-t border-zinc-900 text-xs text-zinc-600 flex flex-col sm:flex-row justify-between gap-2">
+      <span>Independent media tracker. Not affiliated with Universiteit Gent.</span>
+      <a href="https://github.com/gusmet/UGent_bad_press_tracker" target="_blank" rel="noopener" class="hover:text-zinc-400 transition">View repository on GitHub →</a>
+    </footer>
+
   </div>
-
-  <!-- Minimal Footer -->
-  <footer class="max-w-4xl mx-auto w-full text-center text-[10px] text-[#1b8a1b] py-4 mt-6 border-t border-[#145214]/40 z-10">
-    MONITORING SERVICE ARCHIVE // UNIVERSITEIT GENT // PUBLIC PRESS RECORD
-  </footer>
 
   <script>
     const DATA_PATH = './data/status.json';
+    const state = {
+      data: null,
+      sentiment: 'all',
+      severity: 'all',
+      rangeDays: 30,
+    };
 
-    async function loadStatus() {
-      try {
-        const res = await fetch(DATA_PATH, { cache: 'no-store' });
-        if (!res.ok) throw new Error(`HTTP ${res.status}: Data file not reachable`);
-        const data = await res.json();
-        render(data);
-      } catch (err) {
-        console.error('Fatal status load error:', err);
-        document.getElementById('day-counter').textContent = "ERR";
-        document.getElementById('current-status').textContent = "DATA CORRUPTED / OFFLINE";
-        document.getElementById('incident-title').textContent = "Could not parse data/status.json. Check browser console (F12) for syntax errors.";
-        document.getElementById('history-table').innerHTML = '<tr><td colspan="3" class="py-3 text-center text-red-400">TELEMETRY_LINK_BROKEN</td></tr>';
-      }
+    const SEVERITY_BADGES = {
+      high: 'bg-rose-500/15 text-rose-400 border-rose-500/30',
+      medium: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
+      low: 'bg-sky-500/15 text-sky-400 border-sky-500/30',
+    };
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
     }
 
-    function render(data) {
-      const incidentDate = new Date(data.last_incident_date);
-      const diffMs = Math.max(0, Date.now() - incidentDate.getTime());
-      
-      // Calculate full elapsed days
-      const days = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+    function formatDate(iso) {
+      const d = new Date(iso);
+      if (isNaN(d)) return '—';
+      return d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+    }
 
-      document.getElementById('day-counter').textContent = days;
-      document.getElementById('current-status').textContent = days === 0 ? "INCIDENT TODAY" : "STABLE";
-      
-      const record = Math.max(days, data.longest_streak_days || 0);
-      document.getElementById('longest-streak').textContent = `${record} DAYS`;
+    function renderKPIs(data) {
+      const now = Date.now();
+      const ms30d = 30 * 86400000;
+      const events = data.events || [];
 
-      document.getElementById('incident-timestamp').textContent = incidentDate.toISOString().replace('T', ' ').slice(0, 16) + ' UTC';
-      document.getElementById('incident-title').textContent = data.last_incident_title || 'No logged incidents.';
-      
-      const linkElem = document.getElementById('incident-link');
-      if (data.last_incident_url) {
-        linkElem.href = data.last_incident_url;
-        linkElem.classList.remove('hidden');
+      document.getElementById('last-checked').textContent =
+        `Last checked: ${formatDate(data.last_checked_date)}`;
+      document.getElementById('kpi-record').textContent = data.longest_streak_days ?? 0;
+
+      const negEvents = events.filter(e => e.sentiment === 'negative');
+      if (negEvents.length > 0) {
+        const latestNeg = Math.max(...negEvents.map(e => new Date(e.first_seen).getTime()));
+        const daysElapsed = Math.max(0, Math.floor((now - latestNeg) / 86400000));
+        document.getElementById('kpi-days').textContent = daysElapsed;
       } else {
-        linkElem.classList.add('hidden');
+        document.getElementById('kpi-days').textContent = '365+';
       }
 
-      // Populate history log
-      const tbody = document.getElementById('history-table');
-      tbody.innerHTML = '';
+      const recent30 = events.filter(e => (now - new Date(e.first_seen).getTime()) <= ms30d);
+      const neg30 = recent30.filter(e => e.sentiment === 'negative');
+      const pos30 = recent30.filter(e => e.sentiment === 'positive');
 
-      const history = Array.isArray(data.history) && data.history.length > 0 
-        ? [...data.history].reverse() 
-        : [];
+      const negArticles30 = neg30.reduce((sum, e) => sum + (e.articles?.length || 0), 0);
+      const posArticles30 = pos30.reduce((sum, e) => sum + (e.articles?.length || 0), 0);
 
-      if (history.length === 0) {
-        tbody.innerHTML = '<tr><td colspan="3" class="py-3 text-center text-[#1b8a1b]">No historic events logged in current cycle.</td></tr>';
+      document.getElementById('kpi-neg-events').textContent = neg30.length;
+      document.getElementById('kpi-neg-articles').textContent = negArticles30;
+      document.getElementById('kpi-pos-events').textContent = pos30.length;
+      document.getElementById('kpi-pos-articles').textContent = posArticles30;
+
+      const counts = { high: 0, medium: 0, low: 0 };
+      neg30.forEach(e => {
+        if (counts[e.severity] !== undefined) counts[e.severity]++;
+      });
+
+      document.getElementById('sev-high').textContent = counts.high;
+      document.getElementById('sev-med').textContent = counts.medium;
+      document.getElementById('sev-low').textContent = counts.low;
+
+      const totalSev = neg30.length || 1;
+      document.getElementById('bar-high').style.width = `${(counts.high / totalSev) * 100}%`;
+      document.getElementById('bar-med').style.width = `${(counts.medium / totalSev) * 100}%`;
+      document.getElementById('bar-low').style.width = `${(counts.low / totalSev) * 100}%`;
+    }
+
+    function renderMonthlyChart(events) {
+      const container = document.getElementById('monthly-chart');
+      const now = new Date();
+      const buckets = [];
+
+      for (let i = 11; i >= 0; i--) {
+        const d = new Date(now.getFullYear(), now.getMonth() - i, 1);
+        const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+        buckets.push({
+          key,
+          label: d.toLocaleDateString('en-GB', { month: 'short' }),
+          neg: 0,
+          pos: 0,
+        });
+      }
+
+      const bucketMap = Object.fromEntries(buckets.map(b => [b.key, b]));
+      events.forEach(e => {
+        const d = new Date(e.first_seen);
+        if (isNaN(d)) return;
+        const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+        if (!bucketMap[key]) return;
+        if (e.sentiment === 'negative') bucketMap[key].neg++;
+        if (e.sentiment === 'positive') bucketMap[key].pos++;
+      });
+
+      const maxVal = Math.max(1, ...buckets.map(b => Math.max(b.neg, b.pos)));
+
+      container.innerHTML = buckets.map(b => {
+        const negH = Math.round((b.neg / maxVal) * 100);
+        const posH = Math.round((b.pos / maxVal) * 100);
+        return `
+          <div class="flex flex-col items-center h-full justify-end group" title="${b.label}: ${b.neg} bad press, ${b.pos} positive">
+            <div class="w-full flex items-end justify-center gap-1 h-28">
+              <div class="w-2.5 sm:w-3 rounded-t bg-rose-500/85 group-hover:bg-rose-400 transition-all" style="height: ${b.neg ? Math.max(8, negH) : 2}%"></div>
+              <div class="w-2.5 sm:w-3 rounded-t bg-emerald-500/85 group-hover:bg-emerald-400 transition-all" style="height: ${b.pos ? Math.max(8, posH) : 2}%"></div>
+            </div>
+            <span class="mt-2 text-[10px] font-mono text-zinc-500">${b.label}</span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderFeed() {
+      const container = document.getElementById('events-feed');
+      const now = Date.now();
+      const cutoffMs = state.rangeDays * 86400000;
+
+      const filtered = (state.data?.events || []).filter(e => {
+        if ((now - new Date(e.first_seen).getTime()) > cutoffMs) return false;
+        if (state.sentiment !== 'all' && e.sentiment !== state.sentiment) return false;
+        if (state.severity !== 'all') {
+          if (e.sentiment !== 'negative' || e.severity !== state.severity) return false;
+        }
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="p-10 text-center rounded-2xl border border-dashed border-zinc-800 text-zinc-500 text-sm">
+            No matching press events recorded in this timeframe.
+          </div>
+        `;
         return;
       }
 
-      history.forEach(item => {
-        const row = document.createElement('tr');
-        row.className = "hover:bg-[#0c1e0c]";
-        
-        const dateStr = item.date ? item.date.slice(0, 10) : 'UNKNOWN';
-        const title = item.title || 'Untitled incident';
-        const url = item.url || '#';
+      container.innerHTML = filtered.map(evt => {
+        const articles = evt.articles || [];
+        const isPos = evt.sentiment === 'positive';
+        const badgeClass = isPos
+          ? 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30'
+          : (SEVERITY_BADGES[evt.severity] || SEVERITY_BADGES.medium);
+        const badgeText = isPos ? 'Positive' : `${evt.severity || 'medium'} severity`;
 
-        row.innerHTML = `
-          <td class="py-2 pr-4 font-mono text-[#1b8a1b] whitespace-nowrap">${dateStr}</td>
-          <td class="py-2 pr-4 font-medium text-green-300">${title}</td>
-          <td class="py-2 text-right whitespace-nowrap">
-            <a href="${url}" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">[SRC]</a>
-          </td>
+        const articlesHtml = articles.map(a => `
+          <a href="${escapeHtml(a.url)}" target="_blank" rel="noopener"
+             class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 rounded-xl bg-zinc-950/80 border border-zinc-800/80 hover:border-zinc-600 transition group">
+            <div class="min-w-0">
+              <span class="inline-block text-[11px] font-mono font-medium text-zinc-400 mr-2">${escapeHtml(a.source || 'Press')}</span>
+              <span class="text-sm text-zinc-200 group-hover:text-white">${escapeHtml(a.title)}</span>
+            </div>
+            <span class="text-xs font-mono text-zinc-500 shrink-0">${formatDate(a.date)} ↗</span>
+          </a>
+        `).join('');
+
+        return `
+          <details class="rounded-2xl bg-zinc-900/70 border border-zinc-800 hover:border-zinc-700 transition overflow-hidden">
+            <summary class="p-5 cursor-pointer flex items-start justify-between gap-4">
+              <div class="space-y-2 min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium uppercase tracking-wide border ${badgeClass}">
+                    ${escapeHtml(badgeText)}
+                  </span>
+                  <span class="text-xs font-mono text-zinc-500">${formatDate(evt.first_seen)}</span>
+                  <span class="px-2 py-0.5 rounded-full bg-zinc-800 text-zinc-300 text-[11px] font-mono">
+                    ${articles.length} ${articles.length === 1 ? 'article' : 'articles'}
+                  </span>
+                </div>
+                <h3 class="text-base font-semibold text-zinc-100 leading-snug">${escapeHtml(evt.summary)}</h3>
+              </div>
+              <svg class="chevron w-5 h-5 text-zinc-500 shrink-0 mt-1 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </summary>
+            <div class="px-5 pb-5 pt-1 space-y-2 border-t border-zinc-800/60">
+              ${articlesHtml}
+            </div>
+          </details>
         `;
-        tbody.appendChild(row);
+      }).join('');
+    }
+
+    function bindEvents() {
+      document.querySelectorAll('#sentiment-filters .filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.sentiment = btn.dataset.sentiment;
+          document.querySelectorAll('#sentiment-filters .filter-btn').forEach(b => {
+            b.className = 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium text-zinc-400 hover:text-white';
+          });
+          btn.className = 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-zinc-800 text-white';
+          renderFeed();
+        });
+      });
+
+      document.getElementById('severity-filter').addEventListener('change', e => {
+        state.severity = e.target.value;
+        renderFeed();
+      });
+
+      document.getElementById('range-filter').addEventListener('change', e => {
+        state.rangeDays = Number(e.target.value);
+        renderFeed();
       });
     }
 
-    loadStatus();
+    async function init() {
+      bindEvents();
+      try {
+        const res = await fetch(DATA_PATH, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status} loading ${DATA_PATH}`);
+        const data = await res.json();
+
+        if (!Array.isArray(data.events)) {
+          throw new Error('status.json is still using the legacy schema (missing "events" array).');
+        }
+
+        state.data = data;
+        renderKPIs(data);
+        renderMonthlyChart(data.events);
+        renderFeed();
+      } catch (err) {
+        console.error(err);
+        const banner = document.getElementById('error-banner');
+        banner.textContent = `Could not load press telemetry: ${err.message}`;
+        banner.classList.remove('hidden');
+      }
+    }
+
+    init();
   </script>
 </body>
 </html>
