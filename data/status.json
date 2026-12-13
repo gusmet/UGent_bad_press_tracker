@@ -1,18 +1,140 @@
 {
   "last_checked_date": "2026-12-12T21:42:45.787179+00:00",
-  "longest_streak_days": 32,
-  "last_incident_date": "2026-12-06T15:20:44.076691+00:00",
-  "last_incident_title": "NSV stap dichter bij verlies erkenning aan UGent: Sociale Raad geeft positief advies over schrapping - HLN",
-  "last_incident_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ29sVmRhSnJTSHRNZnF0WTJXdi1BcE5Ra3lXUFlsSi1naEQ4WWpaT2xJV29JU0NSdzJWcUdpMTMyMm1oMUhncDYwbGY2OXhzNlpZakxDOFZXZXA0cnJtYzNJT2pvZ0o0VllnSHNLcXFNTDBsWDhTTHdma2V2VFFVaUozYkI0Y2M3X2xJb1dVTWhuQXdkeVFybjh1eVZSN0NwUzB6Yk5abWVOLWQxQUlSbUNUYUhNSGRhNEtVbkVRZTBPTy1BUWVqejQ2MWtlZw?oc=5",
+  "longest_streak_days": 34,
+  "last_incident_date": "2026-12-03T14:38:02.327861+00:00",
+  "last_incident_title": "Nieuwe meldingen van wantoestanden bij Gentse studentenkring diergeneeskunde: universiteit neemt maatregelen - Nieuwsblad",
+  "last_incident_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWWlMS0hEMFlBY3JmUDJQRlNuenI5Uk9FZ1BnSk9JMjF6UE1EYXFaQTJGNEJRLVY3SDZBeXZzWFJReE9zNkhSNWJpYTFoUXMyZXNmajRWUHF2ZEJ1eWpGQmxTcTY2WE9WOGxfT2x1MTI3QjA3MXhQcU45ck5FaW1GNUc5M3dxZ3hieXhSRVhiLWN6U0p4VjQ1N2tpOVpwRDV0b3hYWXpPalM4ZEhJRTFpdkhzVEk4VEtQOGJVdzVuMElXSHdXWWFHcmJqb3hBcXN4WVdKY1VmR2d2QjQ3eFJqQUZiQkhEeDNFQ0lRc0U3Tlo?oc=5",
   "events": [
+    {
+      "event_id": "evt_20261204_vdk_animal_abuse",
+      "sentiment": "negative",
+      "severity": "high",
+      "summary": "UGent investigates veterinary student association following hazing misconduct and criminal animal cruelty complaint.",
+      "first_seen": "2026-12-03T14:38:02.327861+00:00",
+      "last_updated": "2026-12-11T22:57:56.932466+00:00",
+      "articles": [
+        {
+          "date": "2026-12-03T14:38:02.327861+00:00",
+          "source": "VRT",
+          "title": "\"Zo iemand mag toch geen dierenarts worden?\": tuchtprocedures en onderzoek naar leden Diergeneeskundige Kring UGent - VRT",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV3FZck1ZUlh3dGVUU0dWbXdkZmNBblBIU3F5Uy1TZTZRNHBuWlVBRjFYNWtkZ3NTRzFYSTBMV1R1T2FfeXdnanpaeDQ5Zk40ZUFmS0dPVkVTODJDb2s0ZEtqY0ZfMVZhSmJ6UWtqaUEtWWtQdUYyQmVxQzNKOTIzakUxbTBVZWdaZkR1TkY5Wjl4aWRSWE1nM2ZwdXBpQW9sa0p0QjN0QQ?oc=5"
+        },
+        {
+          "date": "2026-12-04T08:53:19.193888+00:00",
+          "source": "HLN",
+          "title": "“Deze persoon mag toch geen dierenarts worden?”: studentenkring UGent onder vuur na grensoverschrijdend gedrag met koe - HLN",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbVZaWjhqM0lYak1wUWFiZnY0UVpraVJhcXdNYXhKQXJLa2lpOGR2RnJmRDQ1dnR5eGg3Sm5SWjVoODAwZzh6MGtVNVZGNFpQdk9HODNnVWNhQ1BBQlk0V200V09ncDRQd2xQV1gyaEhJeU52eWxRZjJPU0Zod1BQYWhqSzc4WERZWUxxa0hmMHhtQ2lmUHJHeHRSUC1XdGFFR0VaS1lmLUo2bHVvcFVyZFhpZndlZWNRVDBobGg1VkFfUHVBa0pIa0tLMjFFb0VhNW00MGFJcmFZRkVxeUNJU1lpOA?oc=5"
+        },
+        {
+          "date": "2026-12-04T20:25:26.737076+00:00",
+          "source": "HLN",
+          "title": "Studentenkring UGent onder vuur na grensoverschrijdend gedrag met koe en wantoestanden tijdens doop: “Deze persoon mag toch geen dierenarts worden?” - HLN",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTTR1alBmaWxRelktcUJHMzRFenYtTmVSVWlzazlrQUxsdVV3VWtJd3pGMHRvN2FjYlQ1MHdTTWlGWHJyeWlldnJ5WlVUTXByeFNtZE43aWNINEk3dW8tb1RoMEwxUDZxU21QUUVlT29rSU1KQlMtYUhXRXY5V2JjSjUwWnNuVjZMWUZZa2hQakdRTERxeU5maGczX1d2QkFuN3N1eWFLdFd0TWhmM041d1J5bUVhWW1lY01QelFEc0RXMVFzUUZUaWhCRFc0c3VGaW5mVW8yYU01dUdTTnRJQldXMFRGbkl5OHE3bTA5TnhrQTVERzVSNFA0N01xYW9XOTlLRDU3SVMycTA?oc=5"
+        },
+        {
+          "date": "2026-12-05T15:17:49.134536+00:00",
+          "source": "VRT",
+          "title": "\"Feiten met koe hebben niets te maken met studentenclub\": Diergeneeskundige Kring UGent reageert na meldingen - VRT",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tM0lCNHV5STRDRDByQlpuV1k2dEFQVy13d0hjQjBiNVNxanduMWI3c1hOVzZ6Z254dUI4SFo2SGZpOUdITGFMSUFueGdzVUQ0YlFMRlJYZUxrTnhGSFc3ODhSaG11eVdPU2dTM1E0a2c2NW5FZC1iM1U3bkc?oc=5"
+        },
+        {
+          "date": "2026-12-05T22:37:37.125358+00:00",
+          "source": "De Standaard",
+          "title": "Onderzoek naar studentenkring Dierengeneeskunde UGent na grensoverschrijdend gedrag met koe - De Standaard",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb0VQZmpDNXBWb2czdmxRWWkteTJKTGxNZFhrRG9EV1MybXBRcW05bHN2TlhaSkV1eW1BUTRnREZ2X2hGYVoxemNyNDlNLS1lNEpINmdZNlM5eUd2TFVRUG1tUkpPM00xXzU4eVh3Y1JId1BVSEhLVTZmZ08yem5MNUNrU0FneWVDaW0yZ0lUZU1TeVg5UGViaGduUFVZaGhDUmtqeER3cFZhdFllY0d6cGtzckpGQ2R1X2pUSTNOOFdURTV5S1hTenBTMTlHOUVQSThkVUhtWmtNUQ?oc=5"
+        },
+        {
+          "date": "2026-12-07T18:40:38.061562+00:00",
+          "source": "VRT",
+          "title": "Animal Rights dient strafklacht in voor dierenmishandeling van kalf door VDK-student UGent - VRT",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXJ1VUNWbHVBYU5TR2h4T3dvcEoxWHhPZV8zZHMxX292Sy1GYzJkLWh6eFAzS05LSjJZQ0pMcFhqeFNGY2N1aWRIelk1dXJ5b21xM0oySlI2VFYtV1lmRlBKTTNxRjBuYUV6Nlc1MlRwWVZtbHFtdUNfRjlfR0ZqQXIybDRNNGtISkdiZ2F1c19xaW1DQ0oyZmRhQUZXdjlnSDQwdmNMdw?oc=5"
+        },
+        {
+          "date": "2026-12-11T22:57:56.932466+00:00",
+          "source": "Nieuwsblad",
+          "title": "Nieuwe meldingen van wantoestanden bij Gentse studentenkring diergeneeskunde: universiteit neemt maatregelen - Nieuwsblad",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWWlMS0hEMFlBY3JmUDJQRlNuenI5Uk9FZ1BnSk9JMjF6UE1EYXFaQTJGNEJRLVY3SDZBeXZzWFJReE9zNkhSNWJpYTFoUXMyZXNmajRWUHF2ZEJ1eWpGQmxTcTY2WE9WOGxfT2x1MTI3QjA3MXhQcU45ck5FaW1GNUc5M3dxZ3hieXhSRVhiLWN6U0p4VjQ1N2tpOVpwRDV0b3hYWXpPalM4ZEhJRTFpdkhzVEk4VEtQOGJVdzVuMElXSHdXWWFHcmJqb3hBcXN4WVdKY1VmR2d2QjQ3eFJqQUZiQkhEeDNFQ0lRc0U3Tlo?oc=5"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20261127_ff0eba",
+      "sentiment": "negative",
+      "severity": "high",
+      "summary": "UGent extends precautionary suspension of controversial researcher Nathan Cofnas amid ongoing disciplinary investigation.",
+      "first_seen": "2026-11-27T16:17:25.720603+00:00",
+      "last_updated": "2026-11-29T15:13:23.259779+00:00",
+      "articles": [
+        {
+          "date": "2026-11-27T16:17:25.720603+00:00",
+          "source": "HLN",
+          "title": "UGent verlengt preventieve schorsing van omstreden onderzoeker Nathan Cofnas met drie maanden - HLN",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWh2cDVRU1VkVmpWRFhjLUZpUXE2SDhyYkF6QXI2SVY1Y0tPMkJNLTU0bmM2MmcwUTlQZ183MHRHbHRJQWw4cTZmbm9nVEtPNzRySHFYTzItalJVV01jNUR3cTBsdTlLYXQzeXgyR1k5c2hhZFJtUjNiNlNkQl9fazhXWUt1aFViNHd6MVp2YzZxUC13YVZlMWMyYjkzRG4xcjk1RHZPcm01c3N2ZGkyaHVZTWpQU210M2dMT08tUEhBdy1XeWc?oc=5"
+        },
+        {
+          "date": "2026-11-28T15:10:57.070593+00:00",
+          "source": "HLN",
+          "title": "Omstreden onderzoeker Nathan Cofnas reageert op verlenging ordemaatregel UGent: “België heeft geen cultuur van vrije meningsuiting” - HLN",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZGlaNEh6WEV0V1JZWHozM1hKamNsdVd5R0pkbnVvWWVYRzZpTkRNNWVTb01RVGk0aHlHRTBwQ2ZweVB0YnRBcGdGSFZ5TFVLbFlZSWdQbEQzNi1Oa25lYUsxWHNKWUVrSzVuNVczb3E2VFA4WUNMbUdNdi1wSXVYV3BHQmh6dGZLaXN0RlFZeDdrMTZWLWRtMU9VU29zMmZLS29jUkZDSUtYMUFtWGpaQjN1OFZhUTg1YmpmOEpOSWN6ZkJVWmxIbGRfUUxIZWl4S2cwS1JXOGZVeVNqZVFlcVg2YWJpTkVrQ3kwQ0g1UmFUUkVh?oc=5"
+        },
+        {
+          "date": "2026-11-28T22:24:35.932685+00:00",
+          "source": "De Standaard",
+          "title": "UGent verlengt ordemaatregel tegen omstreden onderzoeker Cofnas met nog eens drie maanden: “Tuchtonderzoek loopt” - De Standaard",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQclo1bmQ1Qy1HNVpMREtWYjVNLTNzd19mWXEtTmVuQ3Jod1pvRXFFZC1wd3FxQTFLWmxsR0hlWnF6LUktVGtyX1BSUDJOdHd3dE9XNVlGSzZqdDByclViNzA0Zmt6X1ZaQjlPc2toSHQwMVRmZmw3S2QtUGgyY2EyRTBoZmdsdVVpUFZZMVlKTHp4MkF6Sy1tNFNMa1RVZWU0TlFTS1ZPZ1VpRnIyTjV2eEpkeWlhOTF3WDUyLTNpUm12eXd1MW5SdUhKRnZ3UEZNRjlQMktDQW1yTlpKY2tXOGI0cmxBZE1pa0RWUVZDZzlKLWM?oc=5"
+        },
+        {
+          "date": "2026-11-29T15:13:23.259779+00:00",
+          "source": "Nieuwsblad",
+          "title": "UGent verlengt ordemaatregel tegen Nathan Cofnas: ‘rassenrealist’ moet drie maanden langer verplicht telewerken - Nieuwsblad",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQ3JyNDdEVXBlbVhQUmk5QlBET09YS1p3bFAtZ1JDSWJDYnkyaWgxTEhpWDlEOGw0VjFvbElDamZlNmtsRHAzYWQ5RU1DVVFiM1J0cWllbGZHM0NCR1FGdjVKZkZ0ZUhKUDRGdFN4dlJGZktJRWlVd1I1M2VqZURuSWkxYXdxMTJYWTAtSVVEb1ZJRFJpLWNxWGUxenRma1lhclp1clR4S29IS3dISHhEQlJFYm5QdTgySkZQWW1oRjE0Q3NDbUM1TUE5MUhvdkdDbG5Rb05tcmRjbks3a1MwNGpScVhFTlRvSmh3Y3Z5cV9QWFZ5aXQzX1dscEpGLTZOWkw1aWxONmdub3ZkWGVOazdxaUgwZw?oc=5"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261206_nsv_sanctions",
       "sentiment": "negative",
       "severity": "high",
       "summary": "UGent sanctions student association NSV after banned lecture, prompting ministerial criticism and derecognition advice.",
-      "first_seen": "2026-12-06T15:20:44.076691+00:00",
+      "first_seen": "2026-11-24T23:33:16.550535+00:00",
       "last_updated": "2026-12-12T21:42:45.787179+00:00",
       "articles": [
+        {
+          "date": "2026-11-24T23:33:16.550535+00:00",
+          "source": "HLN",
+          "title": "Ondanks verbod gaat lezing van extreemrechtse activist toch door aan UGent: 12 aanhoudingen, UGent bekijkt sancties - HLN",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUmhQYXFoaElGWTk4TW9fYXc1eVZNc0VFZERRUzZEbjRDejUzaGtWcGstSVJ5TXVtLTBMdDJfTGw0WExvVVVyODBacEJYQkFVNVZHVkVacUxEcnhTZE5Pak1tckpnVG8wUjNqVUloRG5Qb1gzQW5lWEc4N3ZhT2EzQ0RaMnRQd0x4VVZqVWp2WU1xUWZYeFlXQjBvdDl6ZzBvT0RrcEZWTVZoMjFfQUJoeG11T3VYUzl4UE9nRWhraVhrUnRGNF9CMWEtZ0hNam51OVRvN3JubXAydXdKRWtaag?oc=5"
+        },
+        {
+          "date": "2026-11-25T03:24:09.486070+00:00",
+          "source": "HLN",
+          "title": "UGent annuleert lezing van extreemrechtse activist uit vrees voor gewelddadige confrontaties - HLN",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNG51X0NHSUQ3NVp2TEloanpoYUdxd0NmLWxQeDBxRXVRdVpkZlA1TG81MlBqSU5LQ0QzQ2FNdFhyYmVPS1RPbXJWQ2xzYXl1cGxhd1llM2tRWS00UTB5REw1WllMdWR2bjlRMWQ5TklHMnpHWG4xM0hLd0NCQ01ndlBjMXowZEhvbHhQei12UzBHU2VVdlYtRkozOEZ2TDVZYzF3Q3hRQ3p0OHFIcFVOWEYtcDcwS2huQTVQS0VTdGhaZXZz?oc=5"
+        },
+        {
+          "date": "2026-11-25T16:54:16.812101+00:00",
+          "source": "VRT",
+          "title": "Lezing van Franse extreemrechtse activist gaat ondanks annulering door aan UGent: studenten barricaderen lokaal - VRT",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXZXNmI3SjlJVjFHdXZyd210bC02cE5ZUGxEemVnNTg2U0lmSDlpaEdJWXMxMzNLT3VGYXpqcVBfZ19US1F0OFc2T2hrby1Iek1aSHRTVFJkcWdkRkU0U3pZTXBsRXBYem9fUTlpWS1Lb0ZrRHVrdlUtNURGeWZtbnpFZGFMR0FOekxmcVpIRTVRSTBfSXRSTEYtQVFueWtIYTg4cw?oc=5"
+        },
+        {
+          "date": "2026-11-26T02:41:00.107222+00:00",
+          "source": "De Wereld Morgen",
+          "title": "“Geef de nazi geen locatie!”: Studenten protesteren tegen lezing van veroordeelde neonazi Xavier Maire aan UGent - De Wereld Morgen",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdnFKTlZsSXo4WEJCSXdvVG5fZ3BrZldid1dPSkh2eGVjX21KeXhPZWxNOXI5clo4NkEwWUNsbml5UldfN2o0YUxtN3Mxc0ZOVGZZaWhLWUxOaFhYb0dESWRuVkhtQVc1NkhUZ2M5SHZ6c3hiT1c4cXR3Z3diYUl6QmhwclUwMl8ySXpKMzVRMVdNWUVHWmZiZVdJdnJlcWw3Tk8tZE9YQl9LV0tqbW5pY0dJcnZDby1XTUo5OGIyakRQQ25PT0p6UXhIWDM2aDdxWEJ0UFAzRXJORW1RZ1h4ZQ?oc=5"
+        },
+        {
+          "date": "2026-11-26T16:31:13.628076+00:00",
+          "source": "De Morgen",
+          "title": "UGent annuleert lezing extreemrechtse activist op advies van de politie, NSV beslist om uiteenzetting toch te laten doorgaan - De Morgen",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNamFLbGh6SE5TbmY5VUtVWUFWRDRwNTB1Nk16bVp4NXVHVzBna2dKMkxXcnNHUnRRUi1rcVY3UGRYSWREWk9ISnY5ZEVZb0ZleERpbFRkbGt3eEpQSW41aTIyV0s5Vm9YTFBlbFU5SE9aRV9DRjExM2dVTkZkOENpdG1oM2dwcDJhbUowdWt0bklIZGVhOFRGM0lhNFhtMWZHMEpCYjBlRk9rbnF1S3c0TWwxc1g5R0h4c0dtSFB6NUNqeXVrYlFGOUJrVkFUR2FIcnhqalhONWtoTDNRYVZ2SU9nQUpVWVQ1Smk4enB3ZEZmQXVvQ2NN?oc=5"
+        },
+        {
+          "date": "2026-11-27T02:41:10.312537+00:00",
+          "source": "PAL NWS",
+          "title": "Lezing van NSV aan UGent ging toch door ondanks verbod, zonder vernielingen - PAL NWS",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53ZFplR1pPdnpkMU9OWlhsZWRDNy1QTl9WQnh1OTd3a3BuYzNlS3ZSZlFXYXJVLUl5bnVqSFpwNVpmV195TWVXam9YdnZoSm5hUkFxTTY4UEVtUnNvNUczbTZlWDRwMnJ6REFNVHdTSGZIaFkzYzJKRjFvRVA?oc=5"
+        },
         {
           "date": "2026-12-06T15:20:44.076691+00:00",
           "source": "v-nieuws",
@@ -46,42 +168,88 @@
       ]
     },
     {
-      "event_id": "evt_20261204_vdk_animal_abuse",
+      "event_id": "evt_20261021_418471",
       "sentiment": "negative",
-      "severity": "high",
-      "summary": "UGent investigates veterinary student association following hazing misconduct and criminal animal cruelty complaint.",
-      "first_seen": "2026-12-04T20:25:26.737076+00:00",
-      "last_updated": "2026-12-11T22:57:56.932466+00:00",
+      "severity": "medium",
+      "summary": "UGent professor sparks controversy after promoting far-right 'great replacement' conspiracy theories on social media.",
+      "first_seen": "2026-10-21T23:02:54.767664+00:00",
+      "last_updated": "2026-10-23T11:09:14.398028+00:00",
       "articles": [
         {
-          "date": "2026-12-04T20:25:26.737076+00:00",
+          "date": "2026-10-21T23:02:54.767664+00:00",
           "source": "HLN",
-          "title": "Studentenkring UGent onder vuur na grensoverschrijdend gedrag met koe en wantoestanden tijdens doop: “Deze persoon mag toch geen dierenarts worden?” - HLN",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTTR1alBmaWxRelktcUJHMzRFenYtTmVSVWlzazlrQUxsdVV3VWtJd3pGMHRvN2FjYlQ1MHdTTWlGWHJyeWlldnJ5WlVUTXByeFNtZE43aWNINEk3dW8tb1RoMEwxUDZxU21QUUVlT29rSU1KQlMtYUhXRXY5V2JjSjUwWnNuVjZMWUZZa2hQakdRTERxeU5maGczX1d2QkFuN3N1eWFLdFd0TWhmM041d1J5bUVhWW1lY01QelFEc0RXMVFzUUZUaWhCRFc0c3VGaW5mVW8yYU01dUdTTnRJQldXMFRGbkl5OHE3bTA5TnhrQTVERzVSNFA0N01xYW9XOTlLRDU3SVMycTA?oc=5"
+          "title": "UGent-professor noemt rellen in Frankrijk en Brussel ‘teken van omvolking’: “Europa is christelijk, laat ons dat zo houden” - HLN",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYjlaUjR5NnhpZ0VueGlKaVY4UFhJc0tJdjVsV2o0QUVnTkZyM1lRZWJsbDdGSlRsVkMxRkdoN1NzZjg0ZFFOb1RkR0hQM2pmX2FvZlJadGlUOU9fZkQzOTU2Wm5XdGZDODFKQ1ZRV1ZIYktLMzFhV1VEaFRhQnlITVYyejllNWFQbGF1RXE1cmJnNE5vNk1oOWJSZHpNWGZXZTV5YVFqSTZYaWI2dGNZNWF0QTZRZ1h1UHFMS0hnUUZtbXFEQXROdFd1cXNrQTNfbE01dUwxZGdrMWJmS2pNa2R0MWFvUQ?oc=5"
         },
         {
-          "date": "2026-12-05T15:17:49.134536+00:00",
+          "date": "2026-10-23T11:09:14.398028+00:00",
+          "source": "Apache",
+          "title": "UGent-professor Poels verspreidt extreemrechtse complottheorie op sociale media - Apache",
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE83c2lPZ0VzY180cU4wVUFqUHk5bjNLMjBNLXdsRkVtVmpNTGtsb2xBMFh6V200eUQ3d0x1bmd2WQ?oc=5"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20261021_5daa5f",
+      "sentiment": "negative",
+      "severity": "medium",
+      "summary": "Apache report questions scientific integrity of UGent Commission for Scientific Integrity chairman Freddy Mortier.",
+      "first_seen": "2026-10-21T11:21:06.182172+00:00",
+      "last_updated": "2026-10-21T11:21:06.182172+00:00",
+      "articles": [
+        {
+          "date": "2026-10-21T11:21:06.182172+00:00",
+          "source": "apache.be",
+          "title": "Waarom het commissievoorzitter Mortier zelf aan wetenschappelijke integriteit ontbreekt - apache.be",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3o3ZkN5eFhuel9xcXlrV1o4WW43eXpVXzB4WnV1bjFrSkd4OTNweEo4azhaTm16Q2tPQTVuNU9UbUMyQ1g4UG9FMEZRN3VlMEsySW9JZDh6SUpMOTZxMnBzZGstb09aT3diNW40YlVITWZXME9UUHZiZFJYTm9DUFlraXdsZmppQlptRzlidlN3VnY2OGpabU1vdFpSRVFROEdhMWNVMTZwQ0JWQ3RhcW5n?oc=5"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20261020_777926",
+      "sentiment": "negative",
+      "severity": "low",
+      "summary": "African Languages and Cultures students and staff publish open letter urging UGent action on inclusion.",
+      "first_seen": "2026-10-20T22:58:44.759210+00:00",
+      "last_updated": "2026-10-20T22:58:44.759210+00:00",
+      "articles": [
+        {
+          "date": "2026-10-20T22:58:44.759210+00:00",
+          "source": "De Wereld Morgen",
+          "title": "Open brief van studenten en medewerkers Afrikaanse Talen en Culturen aan UGent: 'Thuishoren vereist actie' - De Wereld Morgen",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd2p6dUhSLWJDakk1d1lPNWtGV1ZrVEZiTDBxU1BIXy1ldVhyRTkxSHZIR3lNeVVFQnZBb1BnSUwyWnJvZjFyVGQtWDlPaEJhaXk2d3FNUkZhaS1MUTZ3OUttNkVQd21XTlZveGpRZXVUSzhDOWVUTlM1bTdidVVGVEJLeERLbjM3S0VUQkRmd3d1N1J3b3M2bkt1MThIMWJTd1k2a2hvM2NPMUxGVGd2X3RjRC1wQXZBMk1RSXBMb3VUdmtMWk82T2N3RVM4TFgzeGM5dzEwTkY5SzJxcnNN?oc=5"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20261020_94dd72",
+      "sentiment": "negative",
+      "severity": "medium",
+      "summary": "UGent holds lectures in cinema due to room shortage, drawing student council criticism.",
+      "first_seen": "2026-10-20T20:52:24.161936+00:00",
+      "last_updated": "2026-10-20T20:52:24.161936+00:00",
+      "articles": [
+        {
+          "date": "2026-10-20T20:52:24.161936+00:00",
           "source": "VRT",
-          "title": "\"Feiten met koe hebben niets te maken met studentenclub\": Diergeneeskundige Kring UGent reageert na meldingen - VRT",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tM0lCNHV5STRDRDByQlpuV1k2dEFQVy13d0hjQjBiNVNxanduMWI3c1hOVzZ6Z254dUI4SFo2SGZpOUdITGFMSUFueGdzVUQ0YlFMRlJYZUxrTnhGSFc3ODhSaG11eVdPU2dTM1E0a2c2NW5FZC1iM1U3bkc?oc=5"
-        },
+          "title": "UGent geeft 2 jaar lang les in cinema uit plaatsgebrek, studentenraad wil betere digitale oplossingen - VRT",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNallGSkJ3S0l3SlE5WDI5Zk9xcm44VmNHX2k4OHZ5VkVkdHprS3dDVjBuUGR3ZlVRUWg3MlpTMlkxamRGZGtLTkpMQXNEc0RTeEZkcTdSMXpTeF9UTjUwNzAyX3liRmlrak9GODFUS3ZhM3paMHlHU2tmRkhIcTNrM2h2Q3NSSG9xYUJtdXlWbFgybG0tSEZzT2VoR1dKbUNGOTNpSTRGTXY?oc=5"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20260918_1b7f18",
+      "sentiment": "negative",
+      "severity": "medium",
+      "summary": "Protesters heckle rector De Sutter at academic opening demanding dismissal of controversial researcher Cofnas.",
+      "first_seen": "2026-09-18T09:30:00Z",
+      "last_updated": "2026-09-18T09:30:00Z",
+      "articles": [
         {
-          "date": "2026-12-05T22:37:37.125358+00:00",
-          "source": "De Standaard",
-          "title": "Onderzoek naar studentenkring Dierengeneeskunde UGent na grensoverschrijdend gedrag met koe - De Standaard",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb0VQZmpDNXBWb2czdmxRWWkteTJKTGxNZFhrRG9EV1MybXBRcW05bHN2TlhaSkV1eW1BUTRnREZ2X2hGYVoxemNyNDlNLS1lNEpINmdZNlM5eUd2TFVRUG1tUkpPM00xXzU4eVh3Y1JId1BVSEhLVTZmZ08yem5MNUNrU0FneWVDaW0yZ0lUZU1TeVg5UGViaGduUFVZaGhDUmtqeER3cFZhdFllY0d6cGtzckpGQ2R1X2pUSTNOOFdURTV5S1hTenBTMTlHOUVQSThkVUhtWmtNUQ?oc=5"
-        },
-        {
-          "date": "2026-12-07T18:40:38.061562+00:00",
-          "source": "VRT",
-          "title": "Animal Rights dient strafklacht in voor dierenmishandeling van kalf door VDK-student UGent - VRT",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXJ1VUNWbHVBYU5TR2h4T3dvcEoxWHhPZV8zZHMxX292Sy1GYzJkLWh6eFAzS05LSjJZQ0pMcFhqeFNGY2N1aWRIelk1dXJ5b21xM0oySlI2VFYtV1lmRlBKTTNxRjBuYUV6Nlc1MlRwWVZtbHFtdUNfRjlfR0ZqQXIybDRNNGtISkdiZ2F1c19xaW1DQ0oyZmRhQUZXdjlnSDQwdmNMdw?oc=5"
-        },
-        {
-          "date": "2026-12-11T22:57:56.932466+00:00",
-          "source": "Nieuwsblad",
-          "title": "Nieuwe meldingen van wantoestanden bij Gentse studentenkring diergeneeskunde: universiteit neemt maatregelen - Nieuwsblad",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWWlMS0hEMFlBY3JmUDJQRlNuenI5Uk9FZ1BnSk9JMjF6UE1EYXFaQTJGNEJRLVY3SDZBeXZzWFJReE9zNkhSNWJpYTFoUXMyZXNmajRWUHF2ZEJ1eWpGQmxTcTY2WE9WOGxfT2x1MTI3QjA3MXhQcU45ck5FaW1GNUc5M3dxZ3hieXhSRVhiLWN6U0p4VjQ1N2tpOVpwRDV0b3hYWXpPalM4ZEhJRTFpdkhzVEk4VEtQOGJVdzVuMElXSHdXWWFHcmJqb3hBcXN4WVdKY1VmR2d2QjQ3eFJqQUZiQkhEeDNFQ0lRc0U3Tlo?oc=5"
+          "date": "2026-09-18T09:30:00Z",
+          "source": "Unknown",
+          "title": "Actievoerders jouwen rector De Sutter uit bij opening academiejaar UGent: \"Cofnas moet ontslagen worden\"",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/09/18/betogers-start-academiejaar-ugent-universiteit-petra-de-sutter-u/"
         }
       ]
     }
