@@ -1,6 +1,11 @@
 name: Backfill Historical Events (One-Off)
 
 on:
+  push:
+    branches:
+      - your-branch-name
+    paths-ignore:
+      - "data/status.json"
   workflow_dispatch:
     inputs:
       dry_run:
