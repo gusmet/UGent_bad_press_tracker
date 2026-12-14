@@ -40,7 +40,7 @@ jobs:
       - name: Run backfill_history.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python backfill_year.py
+        run: python -u backfill_year.py
 
       - name: Commit and push updated data/status.json
         if: ${{ !inputs.dry_run }}
