@@ -42,6 +42,13 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -u backfill_year.py
 
+      - name: Upload data/status.json artifact (safety net)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: backfilled-status-json
+          path: data/status.json
+
       - name: Commit and push updated data/status.json
         if: ${{ !inputs.dry_run }}
         run: |
@@ -52,5 +59,6 @@ jobs:
             echo "No changes to data/status.json; skipping commit."
           else
             git commit -m "Backfill historical UGent press events into grouped schema"
+            git pull --rebase origin ${{ github.ref_name }}
             git push
           fi
