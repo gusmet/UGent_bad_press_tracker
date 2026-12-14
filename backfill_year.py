@@ -16,7 +16,7 @@ socket.setdefaulttimeout(30)
 
 DATA_FILE = "data/status.json"
 BACKUP_FILE = "data/status.backup.json"
-MODELS_TO_TRY = ["gemini-3.8-flash", "gemini-2.5-flash"]
+MODELS_TO_TRY = ["gemini-4-hydrogen", "gemini-3.5-flash-lite"]
 
 START_DATE = datetime(2025, 12, 14, tzinfo=timezone.utc)
 END_DATE = datetime(2026, 9, 18, tzinfo=timezone.utc)
@@ -194,7 +194,7 @@ Respond strictly with a single JSON object:
                     return parsed["groups"]
             except Exception as e:
                 err_msg = str(e)
-                if "503" in err_msg or "UNAVAILABLE" in err_msg or "429" in err_msg:
+                if any(code in err_msg for code in ("503", "504", "UNAVAILABLE", "DEADLINE_EXCEEDED", "429")):
                     wait = attempt * 5
                     print(f"  [{model_name} attempt {attempt}] Busy. Waiting {wait}s...", file=sys.stderr)
                     time.sleep(wait)
