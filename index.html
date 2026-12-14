@@ -529,7 +529,7 @@
           if (e.sentiment !== 'negative' || e.severity !== state.severity) return false;
         }
         return true;
-      });
+      }).sort((a, b) => new Date(b.last_updated || b.first_seen) - new Date(a.last_updated || a.first_seen));
 
       if (filtered.length === 0) {
         container.innerHTML = `
@@ -567,7 +567,15 @@
                   <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium uppercase tracking-wide border ${badgeClass}">
                     ${escapeHtml(badgeText)}
                   </span>
-                  <span class="text-xs font-mono text-zinc-500">${formatDate(evt.first_seen)}</span>
+                  ${(() => {
+                    const firstStr = formatDate(evt.first_seen);
+                    const lastStr = formatDate(evt.last_updated || evt.first_seen);
+                    if (lastStr !== firstStr && lastStr !== '—') {
+                      return `<span class="text-xs font-mono text-zinc-500">${firstStr}</span>
+                              <span class="text-xs font-mono text-zinc-300">· Updated ${lastStr}</span>`;
+                    }
+                    return `<span class="text-xs font-mono text-zinc-500">${firstStr}</span>`;
+                  })()}
                   <span class="px-2 py-0.5 rounded-full bg-zinc-800 text-zinc-300 text-[11px] font-mono">
                     ${articles.length} ${articles.length === 1 ? 'article' : 'articles'}
                   </span>
