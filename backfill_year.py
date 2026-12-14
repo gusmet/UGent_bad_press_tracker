@@ -11,6 +11,8 @@ from datetime import datetime, timedelta, timezone
 import feedparser
 from google import genai
 from google.genai import types
+import socket
+socket.setdefaulttimeout(30)
 
 DATA_FILE = "data/status.json"
 BACKUP_FILE = "data/status.backup.json"
@@ -250,7 +252,10 @@ def main():
             if art.get("title"):
                 existing_titles.add(art["title"].strip().lower())
 
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(
+            api_key=api_key,
+            http_options=types.HttpOptions(timeout=60_000),
+        )
     event_map = {e["event_id"]: e for e in data["events"]}
     severity_rank = {"low": 1, "medium": 2, "high": 3}
 
