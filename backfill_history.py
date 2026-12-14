@@ -12,7 +12,7 @@ from google.genai import types
 
 DATA_FILE = "data/status.json"
 BACKUP_FILE = "data/status.backup.json"
-MODELS_TO_TRY = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
+MODELS_TO_TRY = ["gemini-4-hydrogen", "gemini-3.5-flash-lite"]
 RETENTION_DAYS = 365
 
 # Known past false positives that previously entered Git history before filters existed
