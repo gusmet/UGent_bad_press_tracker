@@ -1,15 +1,10 @@
 name: Backfill Historical Events (One-Off)
 
 on:
-  push:
-    branches:
-      - gusmet-patch-2
-    paths-ignore:
-      - "data/status.json"
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Run backfill_history.py and print logs without committing data/status.json"
+        description: "Run backfill_year.py and print logs without committing data/status.json"
         type: boolean
         required: false
         default: false
@@ -35,12 +30,19 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install google-genai
+          pip install google-genai feedparser
 
       - name: Run backfill_history.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python backfill_history.py
+        run: python -u backfill_year.py
+
+      - name: Upload data/status.json artifact (safety net)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: backfilled-status-json
+          path: data/status.json
 
       - name: Commit and push updated data/status.json
         if: ${{ !inputs.dry_run }}
@@ -52,5 +54,6 @@ jobs:
             echo "No changes to data/status.json; skipping commit."
           else
             git commit -m "Backfill historical UGent press events into grouped schema"
+            git pull --rebase origin ${{ github.ref_name }}
             git push
           fi

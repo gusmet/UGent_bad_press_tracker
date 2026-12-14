@@ -16,7 +16,7 @@ RSS_FEED_URL = (
     'https://news.google.com/rss/search?'
     'q="Universiteit+Gent"+OR+"UGent"&hl=nl-BE&gl=BE&ceid=BE:nl&scoring=n'
 )
-MODELS_TO_TRY = ["gemini-3.8-flash", "gemini-2.5-flash"]
+MODELS_TO_TRY = ["gemini-4-hydrogen", "gemini-3.5-flash-lite"]
 RETENTION_DAYS = 365
 EVENT_MATCH_WINDOW_DAYS = 21
 MAX_PROCESSED_IDS = 2000
@@ -207,7 +207,7 @@ Respond strictly with a single JSON object:
                 return parsed
             except Exception as e:
                 err_msg = str(e)
-                if "503" in err_msg or "UNAVAILABLE" in err_msg or "429" in err_msg:
+                if any(code in err_msg for code in ("503", "504", "UNAVAILABLE", "DEADLINE_EXCEEDED", "429")):
                     wait = attempt * 4
                     print(f"[{model_name} attempt {attempt}] Busy ({err_msg[:60]}). Waiting {wait}s...", file=sys.stderr)
                     time.sleep(wait)
