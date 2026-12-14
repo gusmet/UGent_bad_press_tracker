@@ -1,15 +1,10 @@
 name: Backfill Historical Events (One-Off)
 
 on:
-  push:
-    branches:
-      - gusmet-patch-2
-    paths-ignore:
-      - "data/status.json"
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Run backfill_history.py and print logs without committing data/status.json"
+        description: "Run backfill_year.py and print logs without committing data/status.json"
         type: boolean
         required: false
         default: false
