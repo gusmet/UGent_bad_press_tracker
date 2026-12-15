@@ -144,10 +144,13 @@
           <p class="text-xs text-zinc-500">Decaying net press score (above 0 = positive, 0 = neutral, below 0 = negative)</p>
         </div>
         <div id="chart-hover-readout" class="text-xs font-mono text-zinc-400">
-          Hover graph to inspect weekly score
+          Hover or tap graph to inspect weekly score
         </div>
       </div>
       <div id="reputation-chart" class="w-full overflow-hidden"></div>
+   <div id="chart-contributors" class="mt-4 pt-4 border-t border-zinc-800/80 min-h-[116px]">
+     <div class="text-xs text-zinc-500">Hover over the graph to inspect the largest contributing events at that point in time.</div>
+   </div>
     </section>
 
     <!-- Controls & Filter Bar -->
@@ -167,8 +170,8 @@
         </select>
 
         <select id="range-filter" class="bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs rounded-xl px-3 py-2 focus:outline-none focus:border-zinc-600">
+          <option value="365" selected>Last 12 Months</option>
           <option value="30">Last 30 Days</option>
-          <option value="365">Last 12 Months</option>
         </select>
       </div>
     </section>
@@ -191,12 +194,14 @@
     const STATUS_THRESHOLD = 0.5;
     const SEVERITY_WEIGHTS = { high: -3, medium: -2, low: -1 };
     const POSITIVE_WEIGHT = 2;
+    const CONTRIBUTION_MIN_IMPACT = 0.25;
+    const MAX_HOVER_CONTRIBUTORS = 4;
 
     const state = {
       data: null,
       sentiment: 'all',
       severity: 'all',
-      rangeDays: 30,
+      rangeDays: 365,
     };
 
     const SEVERITY_BADGES = {
@@ -225,17 +230,40 @@
       return 0;
     }
 
-    function computeReputationScore(events, atMs) {
+    function computeReputationDetails(events, atMs) {
       let score = 0;
+      const active = [];
+
       for (const evt of events) {
         const evtMs = new Date(evt.first_seen).getTime();
         if (isNaN(evtMs) || evtMs > atMs) continue;
         const deltaDays = (atMs - evtMs) / 86400000;
         if (deltaDays > DECAY_CUTOFF_DAYS) continue;
+
         const decay = Math.pow(0.5, deltaDays / HALF_LIFE_DAYS);
-        score += eventWeight(evt) * decay;
+        const impact = eventWeight(evt) * decay;
+        score += impact;
+
+        if (Math.abs(impact) >= CONTRIBUTION_MIN_IMPACT) {
+          active.push({
+            summary: evt.summary,
+            sentiment: evt.sentiment,
+            severity: evt.severity,
+            impact,
+            ageDays: Math.floor(deltaDays),
+          });
+        }
       }
-      return score;
+
+      active.sort((a, b) => Math.abs(b.impact) - Math.abs(a.impact));
+      return {
+        score,
+        contributors: active.slice(0, MAX_HOVER_CONTRIBUTORS),
+      };
+    }
+
+    function computeReputationScore(events, atMs) {
+      return computeReputationDetails(events, atMs).score;
     }
 
     function classifyReputation(score) {
@@ -382,6 +410,45 @@
       document.getElementById('bar-low').style.width = `${(counts.low / totalSev) * 100}%`;
     }
 
+    function renderContributorsPanel(point, isToday = false) {
+      const panel = document.getElementById('chart-contributors');
+      const heading = isToday
+        ? `Active contributors today (${formatDate(point.tMs)})`
+        : `Largest contributors on ${formatDate(point.tMs)}`;
+
+      if (!point.contributors || point.contributors.length === 0) {
+        panel.innerHTML = `
+          <div class="text-[11px] font-mono uppercase tracking-wider text-zinc-500 mb-2">${heading}</div>
+          <div class="text-xs text-zinc-500">No events with decayed impact ≥ ${CONTRIBUTION_MIN_IMPACT.toFixed(1)} at this date.</div>
+        `;
+        return;
+      }
+
+      const rows = point.contributors.map(c => {
+        const isPos = c.impact > 0;
+        const signed = `${isPos ? '+' : ''}${c.impact.toFixed(1)}`;
+        const impactColor = isPos ? 'text-emerald-400' : 'text-rose-400';
+        const ageLabel = c.ageDays === 0 ? 'same day' : `${c.ageDays}d prior`;
+        return `
+          <div class="flex items-center justify-between gap-3 text-xs">
+            <div class="truncate text-zinc-300">
+              <span class="font-mono font-semibold ${impactColor} inline-block w-10 shrink-0">${signed}</span>
+              <span>${escapeHtml(c.summary)}</span>
+            </div>
+            <span class="font-mono text-[11px] text-zinc-500 shrink-0">${ageLabel}</span>
+          </div>
+        `;
+      }).join('');
+
+      panel.innerHTML = `
+        <div class="flex items-center justify-between text-[11px] font-mono uppercase tracking-wider text-zinc-500 mb-2">
+          <span>${heading}</span>
+          <span>Top ${point.contributors.length} (cutoff ≥ ${CONTRIBUTION_MIN_IMPACT.toFixed(1)})</span>
+        </div>
+        <div class="space-y-1.5">${rows}</div>
+      `;
+    }
+
     function renderReputationChart(events) {
       const container = document.getElementById('reputation-chart');
       const readout = document.getElementById('chart-hover-readout');
@@ -402,8 +469,8 @@
 
       for (let i = totalWeeks; i >= 0; i--) {
         const tMs = nowMs - i * 7 * 86400000;
-        const score = computeReputationScore(events, tMs);
-        points.push({ tMs, score });
+        const { score, contributors } = computeReputationDetails(events, tMs);
+        points.push({ tMs, score, contributors });
       }
 
       const maxAbs = Math.max(3, Math.ceil(Math.max(...points.map(p => Math.abs(p.score)))));
@@ -421,7 +488,6 @@
         + coords.map(c => `L${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(' ')
         + ` L${coords[coords.length - 1].x.toFixed(1)},${midY.toFixed(1)} Z`;
 
-      // Month ticks across the 365-day span
       const monthLabels = [];
       const startMs = points[0].tMs;
       const spanMs = nowMs - startMs;
@@ -460,63 +526,108 @@
             </linearGradient>
           </defs>
 
-          <!-- Horizontal Reference Lines -->
           <line x1="${padL}" y1="${padT}" x2="${W - padR}" y2="${padT}" stroke="#27272a" stroke-width="1" />
           <line x1="${padL}" y1="${midY}" x2="${W - padR}" y2="${midY}" stroke="#52525b" stroke-width="1" stroke-dasharray="4 4" />
           <line x1="${padL}" y1="${H - padB}" x2="${W - padR}" y2="${H - padB}" stroke="#27272a" stroke-width="1" />
 
-          <!-- Y-Axis Labels -->
           <text x="${padL - 8}" y="${padT + 4}" text-anchor="end" fill="#10b981" font-size="10" font-family="JetBrains Mono, monospace">+${maxAbs}</text>
           <text x="${padL - 8}" y="${midY + 4}" text-anchor="end" fill="#a1a1aa" font-size="10" font-family="JetBrains Mono, monospace">0</text>
           <text x="${padL - 8}" y="${H - padB + 4}" text-anchor="end" fill="#f43f5e" font-size="10" font-family="JetBrains Mono, monospace">-${maxAbs}</text>
 
-          <!-- Diverging Area Fills -->
           <path d="${areaPath}" fill="url(#grad-pos)" clip-path="url(#clip-pos)" />
           <path d="${areaPath}" fill="url(#grad-neg)" clip-path="url(#clip-neg)" />
 
-          <!-- Diverging Line Strokes -->
           <path d="${linePath}" fill="none" stroke="#10b981" stroke-width="2.2" stroke-linejoin="round" clip-path="url(#clip-pos)" />
           <path d="${linePath}" fill="none" stroke="#f43f5e" stroke-width="2.2" stroke-linejoin="round" clip-path="url(#clip-neg)" />
 
-          <!-- X-Axis Month Labels -->
           ${monthLabels.join('')}
 
-          <!-- Hover Hairline & Marker -->
           <line id="rep-hairline" x1="0" y1="${padT}" x2="0" y2="${H - padB}" stroke="#71717a" stroke-width="1" stroke-dasharray="2 2" opacity="0" />
           <circle id="rep-dot" cx="0" cy="0" r="4.5" fill="#ffffff" stroke="#09090b" stroke-width="2" opacity="0" />
 
-          <!-- Interactive Hover Slices -->
           ${hoverZones}
         </svg>
       `;
 
+      const latestPoint = coords[coords.length - 1];
+      renderContributorsPanel(latestPoint, true);
+
       const svg = document.getElementById('rep-svg');
       const hairline = document.getElementById('rep-hairline');
       const dot = document.getElementById('rep-dot');
+      let pinnedIdx = null;
+
+      function selectIndex(idx) {
+        const c = coords[idx];
+        if (!c) return;
+        const status = classifyReputation(c.score);
+        const signed = `${c.score > 0 ? '+' : ''}${c.score.toFixed(1)}`;
+        hairline.setAttribute('x1', c.x.toFixed(1));
+        hairline.setAttribute('x2', c.x.toFixed(1));
+        hairline.setAttribute('opacity', '1');
+        dot.setAttribute('cx', c.x.toFixed(1));
+        dot.setAttribute('cy', c.y.toFixed(1));
+        dot.setAttribute('fill', c.score >= STATUS_THRESHOLD ? '#10b981' : (c.score <= -STATUS_THRESHOLD ? '#f43f5e' : '#a1a1aa'));
+        dot.setAttribute('opacity', '1');
+        readout.innerHTML = `<span class="text-zinc-200">${formatDate(c.tMs)}</span> · Score <span class="${status.labelColor}">${signed} (${status.label})</span>`;
+        renderContributorsPanel(c, false);
+      }
+
+      function clearSelection() {
+        pinnedIdx = null;
+        hairline.setAttribute('opacity', '0');
+        dot.setAttribute('opacity', '0');
+        readout.textContent = 'Hover or tap graph to inspect weekly score';
+        renderContributorsPanel(latestPoint, true);
+      }
 
       svg.querySelectorAll('.rep-hover-zone').forEach(zone => {
-        zone.addEventListener('mouseenter', () => {
-          const c = coords[Number(zone.dataset.idx)];
-          const status = classifyReputation(c.score);
-          const signed = `${c.score > 0 ? '+' : ''}${c.score.toFixed(1)}`;
-          hairline.setAttribute('x1', c.x.toFixed(1));
-          hairline.setAttribute('x2', c.x.toFixed(1));
-          hairline.setAttribute('opacity', '1');
-          dot.setAttribute('cx', c.x.toFixed(1));
-          dot.setAttribute('cy', c.y.toFixed(1));
-          dot.setAttribute('fill', c.score >= STATUS_THRESHOLD ? '#10b981' : (c.score <= -STATUS_THRESHOLD ? '#f43f5e' : '#a1a1aa'));
-          dot.setAttribute('opacity', '1');
-          readout.innerHTML = `<span class="text-zinc-200">${formatDate(c.tMs)}</span> · Score <span class="${status.labelColor}">${signed} (${status.label})</span>`;
+        const idx = Number(zone.dataset.idx);
+
+        // Desktop mouse hover (only when not pinned by a tap)
+        zone.addEventListener('pointerenter', e => {
+          if (e.pointerType === 'mouse' && pinnedIdx === null) {
+            selectIndex(idx);
+          }
+        });
+
+        // Tap / click toggles pin on that week
+        zone.addEventListener('click', e => {
+          e.stopPropagation();
+          if (pinnedIdx === idx) {
+            clearSelection();
+          } else {
+            pinnedIdx = idx;
+            selectIndex(idx);
+          }
         });
       });
 
-      svg.addEventListener('mouseleave', () => {
-        hairline.setAttribute('opacity', '0');
-        dot.setAttribute('opacity', '0');
-        readout.textContent = 'Hover graph to inspect weekly score';
-      });
-    }
+      // Touch drag scrubbing across slices on mobile
+      svg.addEventListener('touchmove', e => {
+        const touch = e.touches[0];
+        if (!touch) return;
+        const target = document.elementFromPoint(touch.clientX, touch.clientY);
+        if (target && target.classList.contains('rep-hover-zone')) {
+          const idx = Number(target.dataset.idx);
+          pinnedIdx = idx;
+          selectIndex(idx);
+        }
+      }, { passive: true });
 
+      svg.addEventListener('mouseleave', () => {
+        if (pinnedIdx === null) {
+          clearSelection();
+        }
+      });
+
+      // Tapping outside the chart unpins a locked week
+      document.addEventListener('click', e => {
+        if (pinnedIdx !== null && !svg.contains(e.target)) {
+          clearSelection();
+        }
+      });
+      
     function renderFeed() {
       const container = document.getElementById('events-feed');
       const now = Date.now();
