@@ -84,15 +84,16 @@
 
     <!-- Primary KPI Grid -->
     <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-4">
-      <!-- Days Since Last Bad Press -->
+     <!-- Days Since Last Bad Press -->
       <div class="p-5 rounded-2xl bg-zinc-900/70 border border-zinc-800 flex flex-col justify-between">
         <span class="text-xs font-medium uppercase tracking-wider text-zinc-400">Days Without Incident</span>
         <div class="mt-3 flex items-baseline gap-2">
           <span id="kpi-days" class="text-4xl font-bold font-mono text-white">—</span>
           <span class="text-sm text-zinc-500">days</span>
         </div>
-        <div class="mt-3 text-xs text-zinc-500">
-          All-time record: <span id="kpi-record" class="font-mono text-zinc-300">—</span> days
+        <div class="mt-3 space-y-1 text-xs text-zinc-500">
+          <div>Last incident update: <span id="kpi-days-update" class="font-mono text-zinc-300">—</span></div>
+          <div>All-time record: <span id="kpi-record" class="font-mono text-zinc-300">—</span> days</div>
         </div>
       </div>
 
@@ -380,8 +381,16 @@
         const latestNeg = Math.max(...negEvents.map(e => new Date(e.first_seen).getTime()));
         const daysElapsed = Math.max(0, Math.floor((now - latestNeg) / 86400000));
         document.getElementById('kpi-days').textContent = daysElapsed;
+
+        const latestUpdate = Math.max(
+          ...negEvents.map(e => new Date(e.last_updated || e.first_seen).getTime())
+        );
+        const daysSinceUpdate = Math.max(0, Math.floor((now - latestUpdate) / 86400000));
+        document.getElementById('kpi-days-update').textContent =
+          `${daysSinceUpdate} ${daysSinceUpdate === 1 ? 'day' : 'days'} ago`;
       } else {
         document.getElementById('kpi-days').textContent = '365+';
+        document.getElementById('kpi-days-update').textContent = '—';
       }
 
       const recent30 = events.filter(e => (now - new Date(e.first_seen).getTime()) <= ms30d);
@@ -501,7 +510,21 @@
         monthLabels.push(`<text x="${x.toFixed(1)}" y="${H - 8}" text-anchor="middle" fill="#71717a" font-size="10" font-family="JetBrains Mono, monospace">${label}</text>`);
         cursor.setMonth(cursor.getMonth() + 1);
       }
-
+      // Event markers plotted at each event's exact first_seen timestamp
+      const eventMarkers = events
+        .map(evt => {
+          const evtMs = new Date(evt.first_seen).getTime();
+          if (isNaN(evtMs) || evtMs < startMs || evtMs > nowMs) return '';
+          const ratio = (evtMs - startMs) / spanMs;
+          const x = padL + ratio * plotW;
+          const scoreAtEvt = computeReputationScore(events, evtMs);
+          const y = Math.max(padT, Math.min(H - padB, yFor(scoreAtEvt)));
+          const isPos = evt.sentiment === 'positive';
+          const fill = isPos ? '#10b981' : '#f43f5e';
+          const r = isPos ? 2.8 : (evt.severity === 'high' ? 3.8 : (evt.severity === 'medium' ? 3.1 : 2.5));
+          return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}" fill="${fill}" stroke="#09090b" stroke-width="1.2" opacity="0.95" />`;
+        })
+        .join('');
       const sliceW = plotW / totalWeeks;
       const hoverZones = coords.map((c, idx) =>
         `<rect data-idx="${idx}" x="${(c.x - sliceW / 2).toFixed(1)}" y="${padT}" width="${sliceW.toFixed(1)}" height="${plotH}" fill="transparent" class="cursor-crosshair rep-hover-zone" />`
@@ -539,6 +562,8 @@
 
           <path d="${linePath}" fill="none" stroke="#10b981" stroke-width="2.2" stroke-linejoin="round" clip-path="url(#clip-pos)" />
           <path d="${linePath}" fill="none" stroke="#f43f5e" stroke-width="2.2" stroke-linejoin="round" clip-path="url(#clip-neg)" />
+
+          ${eventMarkers}
 
           ${monthLabels.join('')}
 
