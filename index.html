@@ -517,7 +517,7 @@
           if (isNaN(evtMs) || evtMs < startMs || evtMs > nowMs) return '';
           const ratio = (evtMs - startMs) / spanMs;
           const x = padL + ratio * plotW;
-          const y = H - padB;
+          const y = midY;
           const isPos = evt.sentiment === 'positive';
           const fill = isPos ? '#10b981' : '#f43f5e';
           const r = isPos ? 2.8 : (evt.severity === 'high' ? 3.8 : (evt.severity === 'medium' ? 3.1 : 2.5));
