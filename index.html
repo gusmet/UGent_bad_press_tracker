@@ -510,15 +510,14 @@
         monthLabels.push(`<text x="${x.toFixed(1)}" y="${H - 8}" text-anchor="middle" fill="#71717a" font-size="10" font-family="JetBrains Mono, monospace">${label}</text>`);
         cursor.setMonth(cursor.getMonth() + 1);
       }
-      // Event markers plotted at each event's exact first_seen timestamp
+      // Event markers plotted along the bottom x-axis at each event's first_seen timestamp
       const eventMarkers = events
         .map(evt => {
           const evtMs = new Date(evt.first_seen).getTime();
           if (isNaN(evtMs) || evtMs < startMs || evtMs > nowMs) return '';
           const ratio = (evtMs - startMs) / spanMs;
           const x = padL + ratio * plotW;
-          const scoreAtEvt = computeReputationScore(events, evtMs);
-          const y = Math.max(padT, Math.min(H - padB, yFor(scoreAtEvt)));
+          const y = H - padB;
           const isPos = evt.sentiment === 'positive';
           const fill = isPos ? '#10b981' : '#f43f5e';
           const r = isPos ? 2.8 : (evt.severity === 'high' ? 3.8 : (evt.severity === 'medium' ? 3.1 : 2.5));
