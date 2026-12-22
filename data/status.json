@@ -1,10 +1,26 @@
 {
-  "last_checked_date": "2026-12-22T13:38:36.717308+00:00",
+  "last_checked_date": "2026-12-22T21:15:21.098382+00:00",
   "longest_streak_days": 46,
   "last_incident_date": "2026-12-03T14:38:02.327861+00:00",
   "last_incident_title": "UGent legt studentenvereniging VDK tijdelijke maatregelen op na nieuwe meldingen van grensoverschrijdend gedrag - De Standaard",
   "last_incident_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZW92cTFiM1diSW16VWl1eEk2ZXBCQ09ad0V2bTFtSnltS0ZhV0lwZmJtWEFFT2pnTWdnTFEzcndLeHoydDFyYkt0eEcwRU5fVWQxU1lLbVA5MGF6X0k3VWFmNmhybWQ4MmFvVXZUWnpyT2VUQkpkMWpwOW83YmxVXzZ2em9MOVlpckVXOVBSOVFVel9HNGJkaDl1eW9IZk54X05nN3JiQ3NrWmRFaWxJVHN2VG15ZkhHOGpkcFlHd04wZFIzVlVMdTg1OE04eHZHb0pJTWZreE5SQmdQUFJsVms1UkVDYkMxTEJKbVoxbnQ0SUpL?oc=5",
   "events": [
+    {
+      "event_id": "evt_20261222_eb1b32",
+      "sentiment": "negative",
+      "severity": "medium",
+      "summary": "Student association NSV raises funds for legal aid over UGent free speech dispute",
+      "first_seen": "2026-12-22T21:15:17.097777+00:00",
+      "last_updated": "2026-12-22T21:15:17.097777+00:00",
+      "articles": [
+        {
+          "date": "2026-12-22T21:15:17.097777+00:00",
+          "source": "HLN",
+          "title": "NSV zamelt geld in voor juridische bijstand: “Nieuw dieptepunt voor de vrijheid van meningsuiting aan de UGent” - HLN",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSXZKZ2xNRnZLQ0hHWE5ubXVNLUd1MGVxaHhIVjBuX3AyblJ6Sl9SWjM1UjF0WmNQUEgxZWtoYnFiRUM4Vm5xNWkyVWcydGxrZlR1MjhKUzlVZ1RkdFdzZjdXZzVyY3RGbVdtNmJ6YTRQZzROQUoyS1E4S0Z2Mmw2UF9hT0xEUnNwbkNlT2hYTkRHWWx3amk5TVNvMVJocmpWakYxVnRScEJxUEw5WTloa0k0dWlucFAyVGNDUkJ3N3dQUHJyU3pBbldhYWZqYzFUU1dqSkM2NC1OQQ?oc=5"
+        }
+      ]
+    },
     {
       "event_id": "evt_20261218_bcec8c",
       "sentiment": "negative",
@@ -2936,6 +2952,8 @@
     "CBMiswFBVV95cUxObEtkU0ZnbE1STFNZTTVvUk9OQWI5d0FMdERqWDRCTXA1RzJTMXVZZ1dyZ1pTYnYtUkwyYzVnZmh2T051UWxoblVwcGhGSWJjbzMyaWFDMzNiWGFidXctTTF3bElNUnc4Si0tdUMxT2kzUG9QWXR2V3plSzdSQ2VOYWJSTjl6SG4tOE53X3c4cUk4MUZwQWdYdVNlYnRmaWNPRW9RV1A1eXdqblJ4QTdhTWdnSQ",
     "CBMicEFVX3lxTFBtUTZTTXliWkM0LUZOQWVZRk10S1ZOM0JGcmRZeXJ1T2w0TFo0Y0JINDEtV05BV1ZsLVBtRjVheUljcElUZ21vSFJlaDdwYm82OFRzNkgzZ2JIMXdza0J1S0NtbEJ6T181SlZWLVF0QWs",
     "CBMirAFBVV95cUxNQjhLeFowU1NLb194NkZLNnZxTU16Y0RoWWtMQTRTVjN2S1g4Tzd1R0lGR09CSGxSV29QTUxZZTJ5SFNleVp1dGxnT1Jja3pSbzhfQzhPT0ZQc0w5YmVoeGR0X0NpUTVJOWx5R29tRE1ubU5iTEVTUWVuQTV4RlBCb01vQU5DeG5RUERUWFgtNTNKX191X3JiWEJYY2xhQWMza1AyOEVPOU9DWkc1",
-    "CBMiYkFVX3lxTE1MQ0UxczFSX3U5blItSnJYMUtxQUVQZXdDY1lJT0ctMnM2eElxODVlUVYwTmRZV1RNWnlnTF80bGQ3aE9IdmREVjU3TUFqMzlBZENWZGo4cEs2cDg5Z25EVlJ3"
+    "CBMiYkFVX3lxTE1MQ0UxczFSX3U5blItSnJYMUtxQUVQZXdDY1lJT0ctMnM2eElxODVlUVYwTmRZV1RNWnlnTF80bGQ3aE9IdmREVjU3TUFqMzlBZENWZGo4cEs2cDg5Z25EVlJ3",
+    "CBMi2gFBVV95cUxOSXZKZ2xNRnZLQ0hHWE5ubXVNLUd1MGVxaHhIVjBuX3AyblJ6Sl9SWjM1UjF0WmNQUEgxZWtoYnFiRUM4Vm5xNWkyVWcydGxrZlR1MjhKUzlVZ1RkdFdzZjdXZzVyY3RGbVdtNmJ6YTRQZzROQUoyS1E4S0Z2Mmw2UF9hT0xEUnNwbkNlT2hYTkRHWWx3amk5TVNvMVJocmpWakYxVnRScEJxUEw5WTloa0k0dWlucFAyVGNDUkJ3N3dQUHJyU3pBbldhYWZqYzFUU1dqSkM2NC1OQQ",
+    "CBMi6AFBVV95cUxPYUZILVhKZlRxVmE1VE1xUXRYZVpoNjVHbWN3UjhIT0d1YXQtNkJqTFhibDNvNGdGM1VBYlpPY2U1NGZfbXZieXJNbm95YUtIaGJZY3V4dzVFdWFaSG1ieFF5SW11WmVSOWttUUp3VXNIVklTLWl0UERkTkNaOVZMazR4ay1LWENBTXZzQU1jRWpqdVM2d0VteXVaQ201aVpTSjNfSkJsdTlKVTRDejktYkFHVEVtOEo5NjVTNFlVbkpNb3lISFQ5QUJhVmoyc3ZzaVBaWWFGR1F0QmNPMFNtZXFoX0JOUEtx"
   ]
 }
