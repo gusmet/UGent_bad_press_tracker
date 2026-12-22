@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-21T22:52:35.473297+00:00",
+  "last_checked_date": "2026-12-22T13:38:36.717308+00:00",
   "longest_streak_days": 46,
   "last_incident_date": "2026-12-03T14:38:02.327861+00:00",
   "last_incident_title": "UGent legt studentenvereniging VDK tijdelijke maatregelen op na nieuwe meldingen van grensoverschrijdend gedrag - De Standaard",
@@ -11,7 +11,7 @@
       "severity": "high",
       "summary": "UGent formally revokes recognition of student association NSV following banned lecture controversy.",
       "first_seen": "2026-12-18T20:24:40.081385+00:00",
-      "last_updated": "2026-12-19T22:53:14.416566+00:00",
+      "last_updated": "2026-12-22T13:38:32.716850+00:00",
       "articles": [
         {
           "date": "2026-12-18T20:24:40.081385+00:00",
@@ -54,6 +54,12 @@
           "source": "AVS",
           "title": "UGent trekt erkenning studentenvereniging NSV in - AVS",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uT1BOVVVBUjVQZ3BjRDZFZ015REZMT2M4MW1BYnhhdG5EMkU0Rm8zR29nVGxhT0F5YUs0TDYwWWFnblUxbzR6Vk0tTkh6Qnk0OVdNYnFUSjY2TXczV3VUWERMRlpVVUpGeVNFUlpHbTFqckVjWEloZ2xn?oc=5"
+        },
+        {
+          "date": "2026-12-22T13:38:32.716850+00:00",
+          "source": "PAL NWS",
+          "title": "NSV! verliest na de stad ook erkenning van UGent - PAL NWS",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MQ0UxczFSX3U5blItSnJYMUtxQUVQZXdDY1lJT0ctMnM2eElxODVlUVYwTmRZV1RNWnlnTF80bGQ3aE9IdmREVjU3TUFqMzlBZENWZGo4cEs2cDg5Z25EVlJ3?oc=5"
         }
       ]
     },
@@ -2672,34 +2678,6 @@
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdGQ3SU5ZbkRwY2pWQ3B6SElneVI3TjVRWDlBdnEyX1IycFd2a19GU0FycmdLX25OOHF4OHFYNHRVSDZ6X3paZ3hlXzZTSEhiNXdHaFFycW03RnR4Ul9zSDhrc1huMzJRaUVLczJ5d2FHVkRNYmpkMDBVQWI1TDhBZHZJQjRCemtBQWsxcUotdG5rY1VwRHlET0tibm95a0pXWVpTdGt0YXVwWkotR0thZDJWX3dNQlRQM3Z3U2I5X040TlhtLV9Va0pDSlZNeVYwc19TWkx4NUc4c0Zo?oc=5"
         }
       ]
-    },
-    {
-      "event_id": "evt_20251222_832d13",
-      "sentiment": "negative",
-      "severity": "high",
-      "summary": "Controversy over UGent philosophy professor speaking at secret race science conference",
-      "first_seen": "2025-12-22T08:00:00+00:00",
-      "last_updated": "2025-12-24T08:00:00+00:00",
-      "articles": [
-        {
-          "date": "2025-12-22T08:00:00+00:00",
-          "source": "Apache",
-          "title": "Filosofieprofessor van UGent sprak op geheime conferentie van ‘rassenwetenschappers’ - Apache",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdWJMMUZwUExucHpIWTlHem1PZVBwRmtRM2pRb3RiTW1BN3BpcGxib3NZRGhORlhUX3ZROWhObHFDZGgzdVJucVI4TTF1d3dPTEJGalllMEM5OFVtMnhsZTctdTcwNHd5bmUwUVlqZXF4dEtsQktHWU5Mc1JwX2xKUl8yS3ZyazJwWW9NWWdDcS1VVEJGdWNydmFlbmlGd0ctV25fVF9rYlpDNDFzenk2bg?oc=5"
-        },
-        {
-          "date": "2025-12-23T08:00:00+00:00",
-          "source": "Apache",
-          "title": "‘Woke’-bestrijders in de bres voor Gentse professor die rassentheorieën legitimeert - Apache",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONGdDRnpzSWFDUU1hMkkxdGc1VFQ2RUhJdF81V0R2YzYwSTF2akdvdUFUMTl6cmMtRUw2WkhyZklnbDByN2V5QVFWOUJZQW51QTA0YVhPNm5qdzZudXVwRnE1TURLMlltOEx1WmotbVdTWU1ENWtETkg0Q1dGZHVNeTFRZWF2YmZIWmdzdWZTN080MGxrOXBIdGxSdDdaOTgza2QxUm9sVQ?oc=5"
-        },
-        {
-          "date": "2025-12-24T08:00:00+00:00",
-          "source": "Apache",
-          "title": "Extreemrechts op de campus - Apache",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03QUZ5X1VGX281ZUY2dEhlVlQ3SFNtOG9KUnM2Y0hGLXRYOWdTMWJQUzVvVm1lREhtVzVsTUFmcFVXaEt5QnJLb2RmZjR0NVZZdGFtNE1rU05BUTRKVUE?oc=5"
-        }
-      ]
     }
   ],
   "processed_ids": [
@@ -2957,6 +2935,7 @@
     "CBMihgFBVV95cUxOUHdfMUY5aHlZY3NrbkZRQWRBdjRwVkw1TGVwcFNjTzFjNHdUbzlYSzFIQjBST1Y5MmU4Z3dKZkdrbTVZSzlGV0F2LXVYVzVBcnFIdjVYUFRtS3J2MjZCQzVjcW45UmJMcnZfWldDYzhpTmZxMWx1cldQU2FVc0NTaUp1eDY4dw",
     "CBMiswFBVV95cUxObEtkU0ZnbE1STFNZTTVvUk9OQWI5d0FMdERqWDRCTXA1RzJTMXVZZ1dyZ1pTYnYtUkwyYzVnZmh2T051UWxoblVwcGhGSWJjbzMyaWFDMzNiWGFidXctTTF3bElNUnc4Si0tdUMxT2kzUG9QWXR2V3plSzdSQ2VOYWJSTjl6SG4tOE53X3c4cUk4MUZwQWdYdVNlYnRmaWNPRW9RV1A1eXdqblJ4QTdhTWdnSQ",
     "CBMicEFVX3lxTFBtUTZTTXliWkM0LUZOQWVZRk10S1ZOM0JGcmRZeXJ1T2w0TFo0Y0JINDEtV05BV1ZsLVBtRjVheUljcElUZ21vSFJlaDdwYm82OFRzNkgzZ2JIMXdza0J1S0NtbEJ6T181SlZWLVF0QWs",
-    "CBMirAFBVV95cUxNQjhLeFowU1NLb194NkZLNnZxTU16Y0RoWWtMQTRTVjN2S1g4Tzd1R0lGR09CSGxSV29QTUxZZTJ5SFNleVp1dGxnT1Jja3pSbzhfQzhPT0ZQc0w5YmVoeGR0X0NpUTVJOWx5R29tRE1ubU5iTEVTUWVuQTV4RlBCb01vQU5DeG5RUERUWFgtNTNKX191X3JiWEJYY2xhQWMza1AyOEVPOU9DWkc1"
+    "CBMirAFBVV95cUxNQjhLeFowU1NLb194NkZLNnZxTU16Y0RoWWtMQTRTVjN2S1g4Tzd1R0lGR09CSGxSV29QTUxZZTJ5SFNleVp1dGxnT1Jja3pSbzhfQzhPT0ZQc0w5YmVoeGR0X0NpUTVJOWx5R29tRE1ubU5iTEVTUWVuQTV4RlBCb01vQU5DeG5RUERUWFgtNTNKX191X3JiWEJYY2xhQWMza1AyOEVPOU9DWkc1",
+    "CBMiYkFVX3lxTE1MQ0UxczFSX3U5blItSnJYMUtxQUVQZXdDY1lJT0ctMnM2eElxODVlUVYwTmRZV1RNWnlnTF80bGQ3aE9IdmREVjU3TUFqMzlBZENWZGo4cEs2cDg5Z25EVlJ3"
   ]
 }
