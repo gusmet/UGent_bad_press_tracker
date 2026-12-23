@@ -1,23 +1,45 @@
 {
-  "last_checked_date": "2026-12-22T21:15:21.098382+00:00",
+  "last_checked_date": "2026-12-23T13:15:31.220624+00:00",
   "longest_streak_days": 46,
   "last_incident_date": "2026-12-03T14:38:02.327861+00:00",
   "last_incident_title": "UGent legt studentenvereniging VDK tijdelijke maatregelen op na nieuwe meldingen van grensoverschrijdend gedrag - De Standaard",
   "last_incident_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZW92cTFiM1diSW16VWl1eEk2ZXBCQ09ad0V2bTFtSnltS0ZhV0lwZmJtWEFFT2pnTWdnTFEzcndLeHoydDFyYkt0eEcwRU5fVWQxU1lLbVA5MGF6X0k3VWFmNmhybWQ4MmFvVXZUWnpyT2VUQkpkMWpwOW83YmxVXzZ2em9MOVlpckVXOVBSOVFVel9HNGJkaDl1eW9IZk54X05nN3JiQ3NrWmRFaWxJVHN2VG15ZkhHOGpkcFlHd04wZFIzVlVMdTg1OE04eHZHb0pJTWZreE5SQmdQUFJsVms1UkVDYkMxTEJKbVoxbnQ0SUpL?oc=5",
   "events": [
     {
+      "event_id": "evt_20261223_ea06df",
+      "sentiment": "negative",
+      "severity": "medium",
+      "summary": "UGent rector Petra De Sutter reflects on her turbulent first year in office.",
+      "first_seen": "2026-12-23T13:15:01.603345+00:00",
+      "last_updated": "2026-12-23T13:15:01.603345+00:00",
+      "articles": [
+        {
+          "date": "2026-12-23T13:15:01.603345+00:00",
+          "source": "Nieuwsblad",
+          "title": "Petra De Sutter over haar eerste, hobbelige jaar als rector van de UGent: “Gelukkig ben ik niet kapot te krijgen” - Nieuwsblad",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTU1DdWJrM2NiVk1KRjZ6blhFNUNRblY5UHltYlAxZjRNZ1dpY19HdVRSSEp2UTJVSWdjXzYzdEYwVXdCdE9QVzktT1hsTzlFXzBiTmQ4Qm1MRGh5cmxpRlkydEVjeTdwTENsdVRKTzM4cFdwcVBCYjl5LVdaMGhDTWxUUlZsdmh0MDJYRjgzbkRBZTBUdG9zYllsOHJrb1h1VWpqQkRncHdWNVFxRFVZdVZZbjF3WUVOcDk5VUlxVVNiNmd5MWh5VzlLNkJXakwxcEZpbVJlVFl0UUt1VmZiVlNYd0J2bXQ2SEJndWhn?oc=5"
+        }
+      ]
+    },
+    {
       "event_id": "evt_20261222_eb1b32",
       "sentiment": "negative",
       "severity": "medium",
       "summary": "Student association NSV raises funds for legal aid over UGent free speech dispute",
       "first_seen": "2026-12-22T21:15:17.097777+00:00",
-      "last_updated": "2026-12-22T21:15:17.097777+00:00",
+      "last_updated": "2026-12-23T13:15:27.220237+00:00",
       "articles": [
         {
           "date": "2026-12-22T21:15:17.097777+00:00",
           "source": "HLN",
           "title": "NSV zamelt geld in voor juridische bijstand: “Nieuw dieptepunt voor de vrijheid van meningsuiting aan de UGent” - HLN",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSXZKZ2xNRnZLQ0hHWE5ubXVNLUd1MGVxaHhIVjBuX3AyblJ6Sl9SWjM1UjF0WmNQUEgxZWtoYnFiRUM4Vm5xNWkyVWcydGxrZlR1MjhKUzlVZ1RkdFdzZjdXZzVyY3RGbVdtNmJ6YTRQZzROQUoyS1E4S0Z2Mmw2UF9hT0xEUnNwbkNlT2hYTkRHWWx3amk5TVNvMVJocmpWakYxVnRScEJxUEw5WTloa0k0dWlucFAyVGNDUkJ3N3dQUHJyU3pBbldhYWZqYzFUU1dqSkM2NC1OQQ?oc=5"
+        },
+        {
+          "date": "2026-12-23T13:15:27.220237+00:00",
+          "source": "pzc.nl",
+          "title": "NSV zamelt geld in voor juridische bijstand: “Nieuw dieptepunt voor de vrijheid van meningsuiting aan de UGent” - pzc.nl",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeExKNndlV0xnbGFJOVdzcEZ5MHZDU2FxQ0NzbDFTWENFQnZIMWRFNnJrQy1sTDA5ek0xWkhpMldpVlVqQWlYMkw1REpZTFEydWJuZDFFdGR1eVhoOV82V3lWaTYwajFQM1prcm45RjJsQnFhdlhJbTlfaC1odjQxM2g5UGlGOEdLWjVqVW0wRGZPR3VCWm9NV1gzVlUzX2g0S1lMUDBnRzh0dndfbU1XTFc0QTMwWW84Znp2Ujd3cjJQSlJoZEVKUTl6RnhvUmxsbUdiWm1zNTNCdw?oc=5"
         }
       ]
     },
@@ -27,7 +49,7 @@
       "severity": "high",
       "summary": "UGent formally revokes recognition of student association NSV following banned lecture controversy.",
       "first_seen": "2026-12-18T20:24:40.081385+00:00",
-      "last_updated": "2026-12-22T13:38:32.716850+00:00",
+      "last_updated": "2026-12-23T13:15:19.428068+00:00",
       "articles": [
         {
           "date": "2026-12-18T20:24:40.081385+00:00",
@@ -76,6 +98,12 @@
           "source": "PAL NWS",
           "title": "NSV! verliest na de stad ook erkenning van UGent - PAL NWS",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MQ0UxczFSX3U5blItSnJYMUtxQUVQZXdDY1lJT0ctMnM2eElxODVlUVYwTmRZV1RNWnlnTF80bGQ3aE9IdmREVjU3TUFqMzlBZENWZGo4cEs2cDg5Z25EVlJ3?oc=5"
+        },
+        {
+          "date": "2026-12-23T13:15:19.428068+00:00",
+          "source": "pzc.nl",
+          "title": "Na UGent wil Stad Gent ook erkenning van studentenvereniging NSV intrekken - pzc.nl",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZk5uWlY5czY2TnBsMTlxLUV6eEVKaTVNQU5jbHUzREhPRlpQU002VWJuT0FEdW5ZQzYtZ21heUk0NzJjcEdZQ0pNS2J6TUdjakdkeGZHekEyNm5CV25tdE9NUUpJOE81Sl84MXF2UUY1OG9RSHF0a2pQMXNpa2lxMDhBemNJN3Eyc09NV2pDaDlKaWdDXzFUcE00aWVzTzRqNm5tWVAzWC1fanNr?oc=5"
         }
       ]
     },
@@ -2954,6 +2982,9 @@
     "CBMirAFBVV95cUxNQjhLeFowU1NLb194NkZLNnZxTU16Y0RoWWtMQTRTVjN2S1g4Tzd1R0lGR09CSGxSV29QTUxZZTJ5SFNleVp1dGxnT1Jja3pSbzhfQzhPT0ZQc0w5YmVoeGR0X0NpUTVJOWx5R29tRE1ubU5iTEVTUWVuQTV4RlBCb01vQU5DeG5RUERUWFgtNTNKX191X3JiWEJYY2xhQWMza1AyOEVPOU9DWkc1",
     "CBMiYkFVX3lxTE1MQ0UxczFSX3U5blItSnJYMUtxQUVQZXdDY1lJT0ctMnM2eElxODVlUVYwTmRZV1RNWnlnTF80bGQ3aE9IdmREVjU3TUFqMzlBZENWZGo4cEs2cDg5Z25EVlJ3",
     "CBMi2gFBVV95cUxOSXZKZ2xNRnZLQ0hHWE5ubXVNLUd1MGVxaHhIVjBuX3AyblJ6Sl9SWjM1UjF0WmNQUEgxZWtoYnFiRUM4Vm5xNWkyVWcydGxrZlR1MjhKUzlVZ1RkdFdzZjdXZzVyY3RGbVdtNmJ6YTRQZzROQUoyS1E4S0Z2Mmw2UF9hT0xEUnNwbkNlT2hYTkRHWWx3amk5TVNvMVJocmpWakYxVnRScEJxUEw5WTloa0k0dWlucFAyVGNDUkJ3N3dQUHJyU3pBbldhYWZqYzFUU1dqSkM2NC1OQQ",
-    "CBMi6AFBVV95cUxPYUZILVhKZlRxVmE1VE1xUXRYZVpoNjVHbWN3UjhIT0d1YXQtNkJqTFhibDNvNGdGM1VBYlpPY2U1NGZfbXZieXJNbm95YUtIaGJZY3V4dzVFdWFaSG1ieFF5SW11WmVSOWttUUp3VXNIVklTLWl0UERkTkNaOVZMazR4ay1LWENBTXZzQU1jRWpqdVM2d0VteXVaQ201aVpTSjNfSkJsdTlKVTRDejktYkFHVEVtOEo5NjVTNFlVbkpNb3lISFQ5QUJhVmoyc3ZzaVBaWWFGR1F0QmNPMFNtZXFoX0JOUEtx"
+    "CBMi6AFBVV95cUxPYUZILVhKZlRxVmE1VE1xUXRYZVpoNjVHbWN3UjhIT0d1YXQtNkJqTFhibDNvNGdGM1VBYlpPY2U1NGZfbXZieXJNbm95YUtIaGJZY3V4dzVFdWFaSG1ieFF5SW11WmVSOWttUUp3VXNIVklTLWl0UERkTkNaOVZMazR4ay1LWENBTXZzQU1jRWpqdVM2d0VteXVaQ201aVpTSjNfSkJsdTlKVTRDejktYkFHVEVtOEo5NjVTNFlVbkpNb3lISFQ5QUJhVmoyc3ZzaVBaWWFGR1F0QmNPMFNtZXFoX0JOUEtx",
+    "CBMi7gFBVV95cUxQTU1DdWJrM2NiVk1KRjZ6blhFNUNRblY5UHltYlAxZjRNZ1dpY19HdVRSSEp2UTJVSWdjXzYzdEYwVXdCdE9QVzktT1hsTzlFXzBiTmQ4Qm1MRGh5cmxpRlkydEVjeTdwTENsdVRKTzM4cFdwcVBCYjl5LVdaMGhDTWxUUlZsdmh0MDJYRjgzbkRBZTBUdG9zYllsOHJrb1h1VWpqQkRncHdWNVFxRFVZdVZZbjF3WUVOcDk5VUlxVVNiNmd5MWh5VzlLNkJXakwxcEZpbVJlVFl0UUt1VmZiVlNYd0J2bXQ2SEJndWhn",
+    "CBMirAFBVV95cUxOZk5uWlY5czY2TnBsMTlxLUV6eEVKaTVNQU5jbHUzREhPRlpQU002VWJuT0FEdW5ZQzYtZ21heUk0NzJjcEdZQ0pNS2J6TUdjakdkeGZHekEyNm5CV25tdE9NUUpJOE81Sl84MXF2UUY1OG9RSHF0a2pQMXNpa2lxMDhBemNJN3Eyc09NV2pDaDlKaWdDXzFUcE00aWVzTzRqNm5tWVAzWC1fanNr",
+    "CBMi2gFBVV95cUxNeExKNndlV0xnbGFJOVdzcEZ5MHZDU2FxQ0NzbDFTWENFQnZIMWRFNnJrQy1sTDA5ek0xWkhpMldpVlVqQWlYMkw1REpZTFEydWJuZDFFdGR1eVhoOV82V3lWaTYwajFQM1prcm45RjJsQnFhdlhJbTlfaC1odjQxM2g5UGlGOEdLWjVqVW0wRGZPR3VCWm9NV1gzVlUzX2g0S1lMUDBnRzh0dndfbU1XTFc0QTMwWW84Znp2Ujd3cjJQSlJoZEVKUTl6RnhvUmxsbUdiWm1zNTNCdw"
   ]
 }
