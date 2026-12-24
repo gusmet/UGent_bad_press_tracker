@@ -1,5 +1,5 @@
 {
-  "last_checked_date": "2026-12-24T13:25:39.553175+00:00",
+  "last_checked_date": "2026-12-24T21:04:45.755176+00:00",
   "longest_streak_days": 46,
   "last_incident_date": "2026-12-03T14:38:02.327861+00:00",
   "last_incident_title": "UGent legt studentenvereniging VDK tijdelijke maatregelen op na nieuwe meldingen van grensoverschrijdend gedrag - De Standaard",
@@ -11,7 +11,7 @@
       "severity": "medium",
       "summary": "City of Ghent revokes recognition of student association NSV following UGent's decision",
       "first_seen": "2026-12-24T13:24:15.951759+00:00",
-      "last_updated": "2026-12-24T13:25:28.422154+00:00",
+      "last_updated": "2026-12-24T21:04:41.754629+00:00",
       "articles": [
         {
           "date": "2026-12-24T13:24:15.951759+00:00",
@@ -30,6 +30,12 @@
           "source": "VRT",
           "title": "Gent volgt universiteit en schrapt erkenning radicaal-rechtse studentenvereniging NSV - VRT",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVJDcnU0RUh4NXRhdWtSTnpYM2Jfd3lKM1JMd1ZZTXJJUXZIWjM0Ymp3UERPbm14OHowTmRuZVc2bWI3RHZuM2ZVdWtTWWlEakV2Z19TMVBjbFpMcXhvam91WEkwbFo2cnBiZG1qVHE0SG4tUFh6MEZQZkhrRFhkUWNlYXowNkg2YklJUE5tSUxHcERvZV9SalB5YnRSc0NCd2ZSNGF2aw?oc=5"
+        },
+        {
+          "date": "2026-12-24T21:04:41.754629+00:00",
+          "source": "Nieuwsblad",
+          "title": "Erkenning van de UGent waren ze al kwijt, nu verliest rechtse studentenvereniging NSV ook erkenning van de stad - Nieuwsblad",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQUk1IT1k0UkF5SW8zd0l2YUhta1JzS21jRDhBVGNidzVhVzJtZ1JFb1JhUjh1eHhvbV9la0h2YnNicS03MWc2cWN4QUs4ckhUNk9LMVExUlNleXkzSUVTcGxpdnJSVUdCaFd6aWt6VThpOWJEalkxRnI4VlZOcUJYSkxVTThuaHd4SEt6bXZwYlF5N1AyUXpvVWt1OHVib09PdTZMRU9JYmlLYlpaMG9WYkhNQUhvbnZ2WlBCVHAwOVBfTDM1REZ2azF1SFVtenpBVEIzVU0zRnphQkpaNW5HR1NiMlg4NVMzN0szb3MySDEzQkQxZ0s0Q1BBeUFRTlp6VnVKT3lGWWZRRDV5TGxJSlNMZ3RURXRP?oc=5"
         }
       ]
     },
@@ -3018,6 +3024,7 @@
     "CBMi3AFBVV95cUxPS1JwX1RkY3Y0NzJjUlYwTjdSZkZhUGZ4UzdVQ2xRcC1XYkQyVDF4dFNKN1hPbWNMU1cxdS1jN0t1M01rLUNzaS1iWUR3RUR2cTJzVnJKVk9ES2pvTHhDbVczRkFnZWViNHhvYndrT3ZDVFlzejcyS2xtYXcxZ0R5YU9LdEZUVWp6RWplb0JjSFVab2JPeU12WFdWNkRTRGVOaE5hMVZsVThFNktGaENEaUlIRlhXV0ZGTFNPZ1FsNGNkTFc3VGFQVXhPWjdtbENJNENxUEpyZ2hKX0Nf",
     "CBMilwFBVV95cUxQSWt4U3lfNDRiemt1U0dpSUVHU2d6SEV4ZDlwN0J1a0JPZ0pONktFajFvaVlwZkZ3UUNrUzVWbERWYk1RdXpVNnhYLWI4UVJSdHNkb19HdHRXLTR1UWk1c1RWZGNVdXYzUDhTUmc4YU9TbXVYcUQ2NkhBcG50NlRNc1k4UU5vYXdQR21IRzdDY21LR0tvOWl3",
     "CBMipwFBVV95cUxNTVJDcnU0RUh4NXRhdWtSTnpYM2Jfd3lKM1JMd1ZZTXJJUXZIWjM0Ymp3UERPbm14OHowTmRuZVc2bWI3RHZuM2ZVdWtTWWlEakV2Z19TMVBjbFpMcXhvam91WEkwbFo2cnBiZG1qVHE0SG4tUFh6MEZQZkhrRFhkUWNlYXowNkg2YklJUE5tSUxHcERvZV9SalB5YnRSc0NCd2ZSNGF2aw",
-    "CBMi1AFBVV95cUxOVUlMUXNJREhESDNSWVc2V0FESGh0QjBjUTdvbnJ0MEVVcGtLdGZ3Vk9PM0ttRzZueEtfZGxXM05XNU8yc01vQ3ZGdWgtSlhTbEptOVQwVEk5SGxsT3p3dDE4b0ZhY3k4TzlSZEJjck5nQVh4Sy1lUnBQTlp0WkhNT2NOcW5xVVhiRmt1T3ViQW1hZzh5bFpEcWU0cG1pWThHTWNTbWJJeHdiSUxhRDBYbnFGSzBkWDIxM1lSSlZHaFNLcmdhNTFZbTRJQ0dub0x5MXBuZQ"
+    "CBMi1AFBVV95cUxOVUlMUXNJREhESDNSWVc2V0FESGh0QjBjUTdvbnJ0MEVVcGtLdGZ3Vk9PM0ttRzZueEtfZGxXM05XNU8yc01vQ3ZGdWgtSlhTbEptOVQwVEk5SGxsT3p3dDE4b0ZhY3k4TzlSZEJjck5nQVh4Sy1lUnBQTlp0WkhNT2NOcW5xVVhiRmt1T3ViQW1hZzh5bFpEcWU0cG1pWThHTWNTbWJJeHdiSUxhRDBYbnFGSzBkWDIxM1lSSlZHaFNLcmdhNTFZbTRJQ0dub0x5MXBuZQ",
+    "CBMimAJBVV95cUxQUk1IT1k0UkF5SW8zd0l2YUhta1JzS21jRDhBVGNidzVhVzJtZ1JFb1JhUjh1eHhvbV9la0h2YnNicS03MWc2cWN4QUs4ckhUNk9LMVExUlNleXkzSUVTcGxpdnJSVUdCaFd6aWt6VThpOWJEalkxRnI4VlZOcUJYSkxVTThuaHd4SEt6bXZwYlF5N1AyUXpvVWt1OHVib09PdTZMRU9JYmlLYlpaMG9WYkhNQUhvbnZ2WlBCVHAwOVBfTDM1REZ2azF1SFVtenpBVEIzVU0zRnphQkpaNW5HR1NiMlg4NVMzN0szb3MySDEzQkQxZ0s0Q1BBeUFRTlp6VnVKT3lGWWZRRDV5TGxJSlNMZ3RURXRP"
   ]
 }
